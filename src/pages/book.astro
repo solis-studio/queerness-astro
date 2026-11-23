@@ -21,7 +21,8 @@ import Layout from '../layouts/Layout.astro';
     </div>
     <div><label class="fl">Pronouns</label><input class="fi" type="text" name="pronouns"></div>
     <div><label class="fl">Email</label><input class="fi" type="email" name="email" placeholder="your@email.com" required></div>
-    <div><label class="fl">WhatsApp (include your country code)</label><input class="fi" type="tel" name="whatsapp" placeholder="e.g. +1 555 123 4567" required></div>
+    <div><label class="fl">WhatsApp number, starting with your country code (US and Canada: +1)</label><input class="fi" type="tel" name="whatsapp" placeholder="e.g. +1 555 123 4567" pattern="[+]?[0-9 ()\-]{10,}" title="Your full WhatsApp number with country code, like +1 555 123 4567" required></div>
+    <div><label class="fl">How many people in your group, including you?</label><input class="fi" type="number" name="group-size" min="1" max="30" placeholder="e.g. 2" required></div>
     <div><label class="fl">Dates you're interested in going on an adventure</label><input class="fi" type="text" name="dates" placeholder="e.g. July 12–19" required></div>
     <div>
       <label class="fl">Which tour(s) interest you? Pick as many as you like</label>

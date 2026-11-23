@@ -448,9 +448,9 @@ import Highlights from '../components/Highlights.astro';
     </div>
     <input class="cta-in" type="text" name="pronouns" placeholder="Pronouns">
     <input class="cta-in" type="email" name="email" placeholder="Email" required>
-    <input class="cta-in" type="tel" name="whatsapp" placeholder="WhatsApp (include country code, e.g. +1 555 123 4567)">
+    <input class="cta-in" type="tel" name="whatsapp" placeholder="WhatsApp with country code (US and Canada: +1 555 123 4567)" pattern="[+]?[0-9 ()\-]{10,}" title="Your full WhatsApp number with country code, like +1 555 123 4567" required>
     <input class="cta-in" type="text" name="dates" placeholder="Dates you're coming to Tulum">
-    <input class="cta-in" type="text" name="group-size" placeholder="How many people in your group?">
+    <input class="cta-in" type="number" name="group-size" min="1" max="30" placeholder="How many people in your group, including you?" required>
     <div>
       <label class="fl" style="display:block;margin-bottom:8px;">Which tour(s) interest you? Pick as many as you like</label>
       <div class="tour-checks">
