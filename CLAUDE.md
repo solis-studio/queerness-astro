@@ -11,6 +11,10 @@
 - Hidden live copy of the original page (noindex, not in sitemap): https://queernessexperiences.com/vault-group-trips-e905d524eb/ (works after deploy). Use it to inspect the original visually or copy code.
 - To bring group trips back: copy the archive file over `src/pages/group-trips.astro` (or merge sections), then update copy and prices.
 
+## Camps pivot (Dec 2026)
+- Santi is promoting only 3 trial camps in 2027: Thrift Camp (Mexico City), Birding Camp and Dance Camp (Tulum). The waitlist page (`/waitlist/`) is the camp page and has the camp choice checkboxes.
+- Nothing was deleted. Saved copies: `src/archive/group-trips-plan-my-trip-2026-12.astro` (the Plan my Tulum trip version of the page just before the camps changes), `src/archive/home-before-camps-2026-12.astro`, git tag `group-trips-plan-my-trip-before-camps`, plus everything listed above.
+
 ## Standing rules
 - Never push until Santi says "push" (Netlify credits).
 - Show exact new copy to Santi before changing it.
