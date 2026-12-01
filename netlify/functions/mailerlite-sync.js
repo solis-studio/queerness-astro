@@ -82,7 +82,8 @@ export async function handler(event) {
   if (formName === 'camp-queerness-waitlist') {
     fields.phone = data.phone || undefined;
     fields.camp_group_size = data['group-size'] || undefined;
-    fields.camp_reason = data.reason || undefined;
+    const camps = Array.isArray(data.camp) ? data.camp.join(', ') : data.camp;
+    fields.camp_reason = [camps && `Camps: ${camps}`, data.reason].filter(Boolean).join(' | ') || undefined;
   }
 
   const groups = FORM_GROUPS[formName];
