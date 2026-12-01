@@ -2,6 +2,11 @@
 import Layout from '../layouts/Layout.astro';
 import Highlights from '../components/Highlights.astro';
 import MediaStrip from '../components/MediaStrip.astro';
+const camps = [
+  { place: 'Mexico City', name: 'Thrift and Market Camp', line: 'Dig through vintage racks and local markets with a queer local who knows the best stalls.', img: '/images/santi-market-ucla.jpg', alt: 'Two friends smiling at a Mexico City market stall' },
+  { place: 'Tulum', name: 'Birding Camp', line: 'Go out with expert birders who know every bird by name in English, Spanish, Maya, and Latin.', img: '/images/santi-birding-binoculars.jpg', alt: 'A traveler holding binoculars on a birding walk near Tulum' },
+  { place: 'Tulum', name: 'Dance Camp', line: 'Salsa, bachata, vogue, and waacking, with a crowd that dances like nobody is watching.', video: '/images/dance-class-clip.mp4', poster: '/images/dance-class-pose.jpg', alt: 'A group dancing together in a studio near Tulum' },
+];
 const stripCamp = [
   { src: '/images/tulum-kayak-sunset-lagoon.jpg', alt: 'Two friends kayaking toward a bright orange sunset over the lagoon near Tulum' },
   { video: '/images/queer-camp-tulum-voguing-clip.mp4', poster: '/images/queer-camp-tulum-voguing-poster.jpg', alt: 'Two people voguing together under a palapa on a group trip in Tulum' },
@@ -45,28 +50,26 @@ const stripAdventure = [
   { src: '/images/tulum-friends-sunset-dock.jpeg', alt: 'Friends at sunset on a dock in Tulum' },
 ];
 ---
-<Layout title="Queer Group Trips in Tulum, Camp-Style | Queerness Experiences" description={"Camp spirit, villa comfort: a private villa with a pool, every day planned for you by a queer local."}>
+<Layout title="Camp for Queer Grown-Ups: 2027 Trial Camps | Queerness Experiences" description={"2027 trial camps for sapphic, queer, and trans travelers: Thrift and Market Camp in Mexico City, Birding Camp and Dance Camp in Tulum."}>
 
 <header class="head">
   <div class="head-top">
     <div class="shape-y"></div>
-    <p class="head-eye">★ Queer trip planning in Tulum</p>
-    <h1>Every day planned<br>like day camp</h1>
+    <p class="head-eye">★ Trial camps in 2027</p>
+    <h1>Camp for<br>queer grown-ups</h1>
   </div>
   <div class="head-cols">
   <div class="head-left">
-  <p class="head-body">From the founder of Queerness Experiences, an itinerary designer obsessed with the perfect Tulum day: a dance class, a cenote snorkel, and a dinner you'll talk about for years. Or a slow coffee, an hour of journaling, and a show that night.</p>
-  <p class="head-body head-body-2">Every day is planned around the vibe you want: adventure, rest, culture, and always delicious food. Share your energy, your budget, and what you love, for one traveler or a whole crew. Need a hotel? You'll be connected with a sapphic travel agent.</p>
-  <p class="head-body head-body-2"><a href="/book/" class="btn-groups">Plan my Tulum trip →</a></p>
+  <p class="head-body">Remember the joy of day camp? Now it is for us. In 2027 we are running three trial camps, led by the founder of Queerness Experiences, a queer, bilingual local who has lived in Tulum since 2017: Thrift and Market Camp in Mexico City, plus Birding Camp and Dance Camp in Tulum.</p>
+  <p class="head-body head-body-2">Small groups of sapphic, queer, and trans travelers. You help shape the dates, and the camp that gets the most votes runs first.</p>
+  <p class="head-body head-body-2"><a href="/waitlist/" class="btn-groups">Choose my camp →</a></p>
   <a class="rating-pill" href="https://maps.google.com/?cid=11156748373462575554" target="_blank" rel="noopener">★★★★★ 5.0 · 19 Google reviews of our tours</a>
   <div class="head-chips">
-    <span class="head-chip">Every itinerary focuses on slow travel</span>
-    <span class="head-chip">Exploring cenotes</span>
-    <span class="head-chip">Kayaking the biosphere</span>
-    <span class="head-chip">Dancing/Singing</span>
-    <span class="head-chip">Arts and crafts</span>
-    <span class="head-chip">Birdwatching</span>
-    <span class="head-chip">Pre-Hispanic and Mexican food</span>
+    <span class="head-chip">Thrift and Market Camp · Mexico City</span>
+    <span class="head-chip">Birding with expert birders</span>
+    <span class="head-chip">Dance Camp · Tulum</span>
+    <span class="head-chip">Small groups</span>
+    <span class="head-chip">Led by a queer local</span>
   </div>
   </div>
   <div class="hero-grid">
@@ -79,17 +82,24 @@ const stripAdventure = [
   </div>
 </header>
 
-<section class="plan-prices" aria-label="Trip planning prices">
-  <p class="sec-eye">Trip planning prices</p>
-  <h2>October and November sale</h2>
-  <p class="plan-sale">Through November 30</p>
-  <div class="plan-grid">
-    <div class="plan-card"><span class="plan-days">1 to 2 days</span><span class="plan-was">$75</span><span class="plan-now">$50</span></div>
-    <div class="plan-card"><span class="plan-days">3 to 4 days</span><span class="plan-was">$135</span><span class="plan-now">$90</span></div>
-    <div class="plan-card"><span class="plan-days">5+ days</span><span class="plan-was">$195</span><span class="plan-now">$130</span></div>
+<section class="cp" id="camps" aria-label="2027 trial camps">
+  <p class="sec-eye">Trial camps in 2027</p>
+  <h2>Pick the camp that calls you</h2>
+  <div class="cp-list">
+    {camps.map((c) => (
+      <article class="cp-card">
+        {c.video
+          ? <video src={c.video} poster={c.poster} autoplay muted loop playsinline aria-label={c.alt}></video>
+          : <img src={c.img} alt={c.alt} loading="lazy" />}
+        <div class="cp-body">
+          <p class="cp-place">{c.place}</p>
+          <h3>{c.name}</h3>
+          <p class="cp-line">{c.line}</p>
+          <a href="/waitlist/" class="cp-btn">Choose {c.name} →</a>
+        </div>
+      </article>
+    ))}
   </div>
-  <p class="plan-note">Every plan is built around your energy, your budget, and what you love: adventure, rest, culture, and always delicious food. One price for one traveler or a whole crew.</p>
-  <a href="/book/" class="btn-groups plan-btn">Plan my Tulum trip →</a>
 </section>
 
 <section class="trips-special">
@@ -103,7 +113,7 @@ const stripAdventure = [
     <div class="start-now-text">
       <p class="sec-eye" style="color:var(--dark);">Coming 2027</p>
       <h2>Group trips for sapphic,<br>queer, and trans<br>travelers.</h2>
-      <p>Our 2027 trial camps: Thrift Camp in Mexico City, Birding Camp and Dance Camp in Tulum. Tell us which one calls you.</p>
+      <p>Our 2027 trial camps: Thrift and Market Camp in Mexico City, Birding Camp and Dance Camp in Tulum. Tell us which one calls you.</p>
     </div>
     <div class="start-now-cta">
       <a href="/waitlist/" class="btn-groups">Choose my camp →</a>
@@ -112,11 +122,11 @@ const stripAdventure = [
 </section>
 
 
-<section class="glance" aria-label="Your plan at a glance">
+<section class="glance" aria-label="Camps at a glance">
   <div class="glance-grid">
-    <div><span class="glance-k">Planned for you</span><span class="glance-v">Day-by-day activities, with nap and chill time</span></div>
-    <div><span class="glance-k">Hotels</span><span class="glance-v">Connected with a sapphic travel agent</span></div>
-    <div><span class="glance-k">Not included</span><span class="glance-v">Flights, hotels, and the cost of each activity</span></div>
+    <div><span class="glance-k">Your camp</span><span class="glance-v">Thrift and Market, Birding, or Dance</span></div>
+    <div><span class="glance-k">Your dates</span><span class="glance-v">You help shape them</span></div>
+    <div><span class="glance-k">Your people</span><span class="glance-v">Small groups of sapphic, queer, and trans travelers</span></div>
   </div>
 </section>
 
@@ -345,7 +355,7 @@ body{background:var(--bone);color:var(--dark);font-family:var(--fb);font-size:16
 a{color:inherit;text-decoration:none;}
 
 /* HEADER */
-.head{background:var(--terra);padding:var(--s-md) var(--s-sm) var(--s-lg);position:relative;}
+.head{background:var(--terra);padding:var(--s-md) var(--s-sm) var(--s-md);position:relative;}
 .head-top{position:relative;overflow:hidden;margin:calc(var(--s-md) * -1) calc(var(--s-sm) * -1) 0;padding:var(--s-md) var(--s-sm) var(--s-md);}
 .shape-y{position:absolute;top:0;right:0;width:40%;height:100%;background:var(--yellow);clip-path:polygon(28% 0,100% 0,100% 100%,0 100%);z-index:0;}
 .head-body{font-size:19px;line-height:1.6;color:rgba(255,255,255,0.95);position:relative;z-index:2;max-width:640px;}
@@ -644,4 +654,16 @@ section#reviews .scroll-hint{color:var(--muted) !important;}
 .photo-strip-track{display:flex;align-items:flex-start;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 var(--s-sm);padding:4px var(--s-sm) 8px;-webkit-overflow-scrolling:touch;}
 .photo-strip-track img{flex:0 0 72%;max-width:320px;aspect-ratio:4/3;object-fit:cover;border:3px solid var(--dark);box-shadow:5px 5px 0 var(--terra);scroll-snap-align:start;}
 @media(min-width:900px){.photo-strip-track{padding:4px 40px 8px;scroll-padding:0 40px;}.photo-strip-track img{flex:0 0 280px;width:280px;height:210px;aspect-ratio:auto;max-width:none;}}
+
+.cp{background:var(--bone);padding:var(--s-md) var(--s-sm);border-bottom:3px solid var(--dark);}
+.cp h2{margin:0 0 var(--s-sm);}
+.cp-list{display:grid;gap:24px;max-width:1120px;margin:0 auto;}
+@media(min-width:900px){.cp-list{grid-template-columns:repeat(3,1fr);}.cp{padding:var(--s-lg) 40px;}}
+.cp-card{background:var(--white);border:3px solid var(--dark);box-shadow:6px 6px 0 var(--dark);display:flex;flex-direction:column;}
+.cp-card img,.cp-card video{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;}
+.cp-body{padding:18px 18px 22px;display:flex;flex-direction:column;gap:8px;flex:1;}
+.cp-place{color:var(--magenta);font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:13px;margin:0;}
+.cp-body h3{color:var(--dark);font-family:var(--ff);font-size:26px;line-height:1.1;text-transform:uppercase;margin:0;}
+.cp-line{color:var(--dark);font-size:17px;line-height:1.5;margin:0 0 8px;}
+.cp-btn{align-self:flex-start;margin-top:auto;background:var(--magenta);color:var(--white);border:2px solid var(--dark);padding:12px 18px;font-weight:800;text-decoration:none;}
 </style>
