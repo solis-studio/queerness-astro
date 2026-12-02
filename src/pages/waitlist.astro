@@ -1,17 +1,36 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import MediaStrip from '../components/MediaStrip.astro';
+const camps = [
+  { name: 'Thrift and Market Camp', place: 'Mexico City', img: '/images/santi-market-ucla.jpg', alt: 'Two friends smiling at a Mexico City market stall' },
+  { name: 'Birding Camp', place: 'Tulum', img: '/images/santi-birding-binoculars.jpg', alt: 'A traveler holding binoculars on a birding walk near Tulum' },
+  { name: 'Dance Camp', place: 'Tulum', img: '/images/dance-class-pose.jpg', video: '/images/dance-class-clip.mp4', alt: 'A group dancing together in a studio near Tulum' },
+];
+const stripFood = [
+  { src: '/images/tulum-negro-huitlacoche-blue-corn-quesadilla.jpg', alt: 'Grilled corn, a cocktail and a blue corn quesadilla on a clay-and-wood table in Tulum' },
+  { video: '/images/tulum-tacos-de-canasta-clip.mp4', poster: '/images/tulum-tacos-de-canasta-poster.jpg', alt: 'Building a plate of tacos de canasta with salsas at a restaurant near Tulum' },
+  { src: '/images/tulum-cocktail-night-out.jpg', alt: 'A smiling traveler raising a craft cocktail at a night out in Tulum' },
+  { src: '/images/tulum-watercolor-picnic-fresh-fruit.jpg', alt: 'Friends painting together over a spread of fresh fruit in the jungle near Tulum' },
+];
 ---
-<Layout title="Day Camp Style Group Trips for Queer Grown-Ups | Queerness Experiences" description={"Trial camps in 2027: Thrift and Market Camp in Mexico City, Birding Camp with expert birders and Dance Camp in Tulum. Leave your email to hear first. Led by a queer local, for sapphic, queer, and trans travelers."}>
+<Layout title="Camp Info Call: First Edition 2027 | Queerness Experiences" description={"The first edition, 2027: Thrift and Market Camp in Mexico City, Birding Camp with expert birders and Dance Camp in Tulum. Schedule an info call. Led by a queer local, for sapphic, queer, and trans travelers."}>
 
 <section class="contact" id="waitlist">
-  <p class="sec-eye">Trial camps in 2027</p>
+  <p class="sec-eye">First edition, 2027</p>
   <h1>Day camp style<br>group trips for<br>queer grown-ups</h1>
-  <p class="contact-lead">In 2027 we're running our first trial camps: Thrift and Market Camp in Mexico City, plus Birding Camp and Dance Camp in Tulum. Small groups of sapphic, queer, and trans travelers, and you help shape the dates. Birding Camp is led by expert birders who know every bird by name in English, Spanish, Maya, and Latin. Tell us which camp calls you and you'll hear first.</p>
+  <p class="contact-lead">In 2027 we're running the first edition: Thrift and Market Camp in Mexico City, plus Birding Camp and Dance Camp in Tulum. Small groups of sapphic, queer, and trans travelers, and you help shape the dates. Birding Camp is led by expert birders who know every bird by name in English, Spanish, Latin, and often Mayan. Tell us which camp calls you and we'll set up an info call.</p>
   <div class="wl-chips">
     <span class="wl-chip">Thrift and Market Camp · Mexico City</span>
     <span class="wl-chip">Birding Camp · Tulum</span>
     <span class="wl-chip">Dance Camp · Tulum</span>
   </div>
+  <p class="contact-lead">Every day is planned around the vibe you want: adventure, rest, culture, and always delicious food, including pre-Hispanic and Mexican food.</p>
+  <div class="wl-camps">
+    {camps.map((c) => (
+      <figure>{c.video ? <video src={c.video} poster={c.img} autoplay muted loop playsinline aria-label={c.alt}></video> : <img src={c.img} alt={c.alt} loading="lazy" />}<figcaption>{c.name}<span>{c.place}</span></figcaption></figure>
+    ))}
+  </div>
+  <MediaStrip items={stripFood} id="strip-food-call" label="Food and moments from our trips" />
   <form class="form" name="camp-queerness-waitlist" method="POST" data-netlify="true" action="/thank-you">
     <input type="hidden" name="form-name" value="camp-queerness-waitlist" />
     <div style="display:flex;gap:12px;">
@@ -31,16 +50,22 @@ import Layout from '../layouts/Layout.astro';
         <label class="tour-check"><input type="checkbox" name="camp" value="Something else"> Something else (tell us below)</label>
       </div>
     </div>
+    <div><label class="fl">Good days and times for your info call (with your time zone)</label><input class="fi" type="text" name="call-times" placeholder="e.g. weekday evenings, Eastern time"></div>
     <div><label class="fl">Do you have dates in mind? We can build from there</label><input class="fi" type="text" name="dates" placeholder="e.g. March 2027, a week in July, or flexible"></div>
     <div><label class="fl">How many people?</label><input class="fi" type="text" name="group-size" placeholder="Just you, or a group?"></div>
     <div><label class="fl">What are you most excited about?</label><textarea class="fi" name="reason" rows="3" placeholder="Tell me a bit about you" style="resize:vertical;font-family:var(--fb);"></textarea></div>
-    <button type="submit" class="fsub">Send me the info</button>
+    <button type="submit" class="fsub">Schedule my info call</button>
   </form>
 </section>
 
 </Layout>
 
 <style>
+  .wl-camps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 var(--s-md);}
+  .wl-camps figure{margin:0;background:var(--white);border:3px solid var(--dark);}
+  .wl-camps img,.wl-camps video{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;}
+  .wl-camps figcaption{padding:8px;font-family:var(--fb);font-weight:700;font-size:13px;line-height:1.3;color:var(--dark);}
+  .wl-camps figcaption span{display:block;color:var(--magenta);}
   .wl-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 var(--s-md);}
   .wl-chip{background:rgba(255,255,255,0.14);border:2px solid rgba(255,255,255,0.85);color:var(--white);border-radius:999px;padding:6px 14px;font-family:var(--fb);font-size:14px;font-weight:700;line-height:1.3;}
   .tour-checks{display:grid;grid-template-columns:1fr 1fr;gap:8px;}

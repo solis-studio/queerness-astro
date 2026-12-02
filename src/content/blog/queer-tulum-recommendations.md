@@ -62,6 +62,19 @@ I lead queer and trans travelers around the town I actually live in. These are <
   </div>
 </div>
 
+<div class="post-sell-row">
+<img class="post-photo" src="/images/santi-aperol-spritz-zoom.jpg" alt="Santi smiling and holding up an orange spritz at a cafe in Tulum" style="aspect-ratio:5/4;object-position:center center;">
+
+<div class="post-sell">
+  <p class="post-sell-eye">Ready to see the real Tulum?</p>
+  <p class="post-sell-h">Explore it with a local.</p>
+  <div class="post-sell-btns">
+    <a href="/tours/" class="post-sell-btn post-sell-btn-m"><strong>Small-Group Tours</strong><span>Cenotes, river floats, and food tours with a queer Tulum local, for sapphic, queer, and trans travelers.</span><em>See the Tours →</em></a>
+    <a href="https://queernessexperiences.gumroad.com/l/lgbtq-tulum-guide" class="post-sell-btn post-sell-btn-y"><strong>The Full Guidebook</strong><span>Exploring on your own? 3-4 days, fully planned out.</span><em>Get the Guidebook →</em></a>
+  </div>
+</div>
+</div>
+
 ## Recommendations
 
 <img class="post-photo" src="/images/negro-huitlacoche-spread.jpg" alt="A pre-Hispanic Mexican spread at Negro Huitlacoche in Tulum: grilled corn in a corn husk, a blue corn tortilla, black salt, and a pineapple cocktail on a wooden table" style="aspect-ratio:4/3;object-position:center 50%;">
@@ -128,10 +141,11 @@ I lead queer and trans travelers around the town I actually live in. These are <
   </div></div>
 </div>
 
-<a href="/tours/" style="display:block;background:var(--blue);border:3px solid var(--dark);box-shadow:5px 5px 0 var(--dark);padding:24px;margin:var(--s-md) 0;text-decoration:none;text-align:center;">
+
+<a href="/tours/secret-cenote/" style="display:block;background:var(--blue);border:3px solid var(--dark);box-shadow:5px 5px 0 var(--dark);padding:24px;margin:var(--s-md) 0;text-decoration:none;text-align:center;">
   <img class="post-card-cover" src="/images/secret-cenote-entrance.jpg" alt="Stepping down a wooden ladder into a hidden cenote entrance covered in ferns near Tulum" style="display:block;width:calc(100% + 48px);max-width:none;margin:-24px -24px 18px;aspect-ratio:4/3;object-fit:cover;object-position:center 85%;border-bottom:3px solid var(--dark);" loading="lazy">
   <p style="font-size:18px;font-weight:700;color:var(--white);margin-bottom:14px;">Want a local guide to take you to secret spots?</p>
-  <span style="display:inline-block;background:var(--yellow);color:var(--dark);padding:12px 22px;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:0.04em;">See the Tours →</span>
+  <span style="display:inline-block;background:var(--yellow);color:var(--dark);padding:12px 22px;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:0.04em;">See the Secret Cenote Tour →</span>
 </a>
 
 ## Practical Advice
@@ -202,18 +216,6 @@ I lead queer and trans travelers around the town I actually live in. These are <
   </div></div>
 </div>
 
-<div class="post-sell-row">
-<img class="post-photo" src="/images/santi-aperol-spritz-zoom.jpg" alt="Santi smiling and holding up an orange spritz at a cafe in Tulum" style="aspect-ratio:5/4;object-position:center center;">
-
-<div class="post-sell">
-  <p class="post-sell-eye">Ready to see the real Tulum?</p>
-  <p class="post-sell-h">Explore it with a local.</p>
-  <div class="post-sell-btns">
-    <a href="/tours/" class="post-sell-btn post-sell-btn-m"><strong>Small-Group Tours</strong><span>Cenotes, river floats, and food tours with a queer Tulum local, for sapphic, queer, and trans travelers.</span><em>See the Tours →</em></a>
-    <a href="https://queernessexperiences.gumroad.com/l/lgbtq-tulum-guide" class="post-sell-btn post-sell-btn-y"><strong>The Full Guidebook</strong><span>Exploring on your own? 3-4 days, fully planned out.</span><em>Get the Guidebook →</em></a>
-  </div>
-</div>
-</div>
 
 ## FAQ
 

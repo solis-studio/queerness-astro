@@ -31,7 +31,7 @@ const orgSchema = {
   address: { '@type': 'PostalAddress', addressLocality: 'Tulum', addressRegion: 'Quintana Roo', addressCountry: 'MX' },
 };
 ---
-<Layout title="LGBTQ+ Tulum Tours & Queer Group Trips | Queerness Experiences" description={"Feel at ease in Tulum with a queer local. Cenote, food, and group trips for queer and trans travelers. 5.0★ on Google, and we handle the planning."}>
+<Layout title="Gay & Trans Tulum Tours + Queer Group Trips | Queerness Experiences" description={"Gay, queer, and trans Tulum tours with a queer, bicultural, bilingual guide. Cenote, food, and group trips. 5.0★ on Google, and we handle the planning."}>
 <script type="application/ld+json" set:html={JSON.stringify(orgSchema)} />
 
 <!-- HERO — dominant H1, then photo grid, then body, then CTAs -->
@@ -46,6 +46,10 @@ const orgSchema = {
       <span class="l l3">people</span>
       <span class="l l4">in Tulum.</span>
     </h1>
+    <div class="hero-quick">
+      <a href="#tours" class="btn-p">See the Tours →</a>
+      <a href="#reviews" class="hero-social-proof"><span class="stars">★★★★★</span><span>24 five-star reviews</span></a>
+    </div>
     <div class="hero-grid">
       <img src="/images/hero-grid-mangroves-crop.jpg" alt="Friends swimming through the mangroves in Tulum">
       <img src="/images/hero-grid-cenote-friends.jpg" alt="Friends laughing together at a cenote in Tulum">
@@ -67,7 +71,7 @@ const orgSchema = {
     </div>
     <a href="#reviews" class="hero-social-proof">
       <span class="stars">★★★★★</span>
-      <span>19 five-star reviews</span>
+      <span>24 five-star reviews</span>
     </a>
   </div>
 </header>
@@ -129,6 +133,11 @@ const orgSchema = {
     .friend .friend-intro{flex:1;}
     .friend .friend-box{flex:1;max-width:none !important;margin-top:0 !important;}
   }
+  .hero-quick{position:relative;z-index:2;display:flex;flex-direction:column;align-items:stretch;margin-bottom:var(--s-md);}
+  .hero-quick .hero-social-proof{align-self:center;}
+  @media(max-width:479px){.hero h1{font-size:34px;margin-bottom:var(--s-sm);}}
+  @media(min-width:480px) and (max-width:719px){.hero h1{font-size:44px;}}
+  @media(min-width:720px){.hero-quick{display:none;}}
   .hero-lead{font-size:18px;color:rgba(255,255,255,0.95);margin:0 0 12px;}
   .hero-chips{display:flex;flex-wrap:wrap;gap:8px;}
   .hero-chip{background:rgba(255,255,255,0.14);border:2px solid rgba(255,255,255,0.85);color:var(--white);border-radius:999px;padding:6px 14px;font-family:var(--fb);font-size:14px;font-weight:700;line-height:1.3;}
@@ -413,9 +422,9 @@ const orgSchema = {
       <p class="gline">Book 2 or more months ahead for an early bird rate on private group trips.</p>
       <div class="gbtns">
         <a href="/group-trips/" class="btn-groups">See Group Trips →</a>
-        <a href="/waitlist/" class="btn-groups">Choose my 2027 camp →</a>
+        <a href="/waitlist/" class="btn-groups">Schedule a camp info call →</a>
       </div>
-      <p class="gline" style="margin-top:var(--s-sm);">2027 trial camps: Thrift and Market Camp in Mexico City, Birding Camp and Dance Camp in Tulum. Tell us which one calls you.</p>
+      <p class="gline" style="margin-top:var(--s-sm);">The first edition, 2027: Thrift and Market Camp in Mexico City, Birding Camp and Dance Camp in Tulum. Tell us which one calls you.</p>
     </div>
   </div>
 </section>

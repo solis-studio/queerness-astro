@@ -19,6 +19,59 @@ const FORM_GROUPS = {
   'join-activity': ['201059260753249618'], // Activity Invites
 };
 
+// Camp info call requests also become a to-do in Santi's Notion "Brain Dump".
+// Needs NOTION_TOKEN in Netlify (Site configuration > Environment variables) and
+// the Brain Dump database shared with that Notion integration.
+const NOTION_TODO_DB = '91f9501d68654d2bb731848b2d777785';
+
+async function addWaitlistTodo(data) {
+  const token = process.env.NOTION_TOKEN;
+  if (!token) return;
+  const name = [data['first-name'], data['last-name']].filter(Boolean).join(' ') || data.email || 'Someone';
+  const camp = [].concat(data.camp || []).join(', ') || 'no camp picked';
+  const lines = [
+    ['Camp', camp],
+    ['Email', data.email],
+    ['Phone', data.phone],
+    ['Pronouns', data.pronouns],
+    ['Call times', data['call-times']],
+    ['Dates', data.dates],
+    ['How many', data['group-size']],
+    ['Excited about', data.reason],
+  ].filter(([, v]) => v);
+  const text = (content) => [{ type: 'text', text: { content: String(content).slice(0, 1900) } }];
+  try {
+    const res = await fetch('https://api.notion.com/v1/pages', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${token}`,
+        'Notion-Version': '2022-06-28',
+      },
+      body: JSON.stringify({
+        parent: { database_id: NOTION_TODO_DB },
+        properties: {
+          Task: { title: text(`Camp info call: ${name} (${camp})`) },
+          Business: { select: { name: 'Queer Experiences' } },
+          Quadrant: { select: { name: '1 · Do now' } },
+          'Why it matters': { select: { name: '💰 Converts clients' } },
+          Owner: { select: { name: 'Santi' } },
+          Due: { date: { start: new Date().toISOString().slice(0, 10) } },
+        },
+        children: lines.map(([k, v]) => ({
+          object: 'block',
+          type: 'paragraph',
+          paragraph: { rich_text: text(`${k}: ${v}`) },
+        })),
+      }),
+    });
+    if (!res.ok) console.error('Notion to-do failed:', res.status, await res.text());
+  } catch (err) {
+    // A Notion problem must never stop the email signup.
+    console.error('Notion to-do failed:', err);
+  }
+}
+
 function wpathInterests(data) {
   const labels = {
     'date-cooking-class': 'Cooking class',
@@ -40,12 +93,6 @@ export async function handler(event) {
     return { statusCode: 405, body: 'Method Not Allowed' };
   }
 
-  const apiKey = process.env.MAILERLITE_API_KEY;
-  if (!apiKey) {
-    console.error('MAILERLITE_API_KEY is not set');
-    return { statusCode: 500, body: 'Missing MailerLite API key' };
-  }
-
   let payload;
   try {
     payload = JSON.parse(event.body);
@@ -59,6 +106,14 @@ export async function handler(event) {
   }
 
   const data = payload.data || {};
+  if (formName === 'camp-queerness-waitlist') await addWaitlistTodo(data);
+
+  const apiKey = process.env.MAILERLITE_API_KEY;
+  if (!apiKey) {
+    console.error('MAILERLITE_API_KEY is not set');
+    return { statusCode: 500, body: 'Missing MailerLite API key' };
+  }
+
   const email = data.email;
   if (!email) {
     return { statusCode: 200, body: 'Skipped (no email)' };

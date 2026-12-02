@@ -1,6 +1,6 @@
 ---
 title: "Is Tulum LGBTQ+ Friendly? A Queer & Trans Local's Honest Answer"
-seoTitle: "Is Tulum LGBTQ+ Friendly? Honest Local Answer"
+seoTitle: "Is Tulum Gay & Trans Friendly? A Queer Guide Answers"
 description: "Is Tulum gay and LGBTQ+ friendly? Yes. A queer, nonbinary Mexican local in Tulum since 2017 shares safety tips, Spanish pronouns and where you'll feel at home."
 keyword: "is tulum lgbtq friendly"
 pubDate: 2026-01-20
@@ -253,6 +253,11 @@ Is Tulum safe and friendly for LGBTQIA+ people? Yes, and there are some specific
     </ul>
   </div>
 </div>
+
+<a href="/tours/secret-cenote/" class="post-cta-top">
+  <span class="post-cta-top-eye">Want a cenote private to your group?</span>
+  <span class="post-cta-top-link">See the Secret Cenote Tour →</span>
+</a>
 
 ## Recommendations
 

@@ -1,0 +1,744 @@
+---
+import Layout from '../layouts/Layout.astro';
+import MediaStrip from '../components/MediaStrip.astro';
+const stripTulum = [
+  { src: '/images/tulum-kayak-sunset-lagoon.jpg', alt: 'Two friends kayaking toward a bright orange sunset over the lagoon near Tulum' },
+  { src: '/images/secret-cenote-entrance.jpg', alt: 'Climbing down the hidden entrance to the Secret Cenote near Tulum', pos: 'center 60%' },
+  { src: '/images/secret-cenote-group.jpg', alt: 'Three queer friends laughing together by a cenote near Tulum', pos: 'center 35%' },
+  { src: '/images/tulum-cenote-swing-camp-queerness.jpeg', alt: 'Swinging out over a cenote on a queer group trip in Tulum' },
+  { src: '/images/tulum-mangrove-swim-friends.jpeg', alt: 'Friends swimming through the mangroves in Tulum' },
+  { src: '/images/party-dancing-friends.jpg', alt: 'Queer and trans friends dancing together at a party in Tulum', pos: 'center 38%' },
+];
+---
+<Layout image="https://queernessexperiences.com/images/wpath-og-sweets-stall.jpg" title="Mexico City Tours for WPATH 2026 Attendees | Queerness Experiences" description={"Mexico City food tours Nov 12, plus a Sapphic, Trans & Non-Binary Brunch Nov 13, made for WPATH 2026 attendees and led by Santi Solis. Spots still open."}>
+
+<script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Are these experiences welcoming for trans attendees?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Every vendor and venue we work with is vetted for queer and trans inclusion. These experiences are built by and for our community, trans attendees are not just welcome, they're who we had in mind when designing every experience." }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there still space on the tours?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Spots are open for the Polanco Walking Food Tour and the Roma Market & Queer Dinner Tour on Thursday Nov 12, and for the Sapphic, Trans & Non-Binary Brunch on Friday Nov 13. More dates are available upon request through Nov 15, and we can plan a custom tour for your group." }
+    },
+    {
+      "@type": "Question",
+      "name": "When do I pay?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Nothing is due when you fill out the form. We reply within hours with a booking link to pay and lock in your spot. Sliding scale and group rates are available, just ask." }
+    },
+    {
+      "@type": "Question",
+      "name": "Are these tours only for WPATH attendees?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The daytime tours are exclusively for WPATH 2026 attendees." }
+    },
+    {
+      "@type": "Question",
+      "name": "What's included in the price?",
+      "acceptedAnswer": { "@type": "Answer", "text": "All tours include food or tastings, a non-alcoholic drink, and transportation between stops once the tour begins. Getting to the meeting point is your responsibility, we'll send exact location and logistics once your spot is confirmed." }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my conference schedule changes?",
+      "acceptedAnswer": { "@type": "Answer", "text": "We understand conference schedules can shift. More dates are available upon request through Nov 15, so if your schedule changes we'll move you to another day. Reach out as soon as you know and we will work something out." }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the cancellation policy?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Full refund if cancelled more than 2 weeks in advance. 50% refund between 1 and 2 weeks before the tour. Non-refundable under 1 week." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I follow you on Instagram?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes, follow us at @queerness_experiences_tulum for behind-the-scenes content, tour updates, and queer travel inspiration from Mexico." }
+    },
+    {
+      "@type": "Question",
+      "name": "Will I be misgendered in Spanish?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The people and venues we work with are intrinsically inclusive, genuinely trans-friendly and welcoming, not just tolerant. But Spanish is such a heavily gendered language that gender is built into nearly every other word, so misgendering can still happen even with people who are fully accepting. When it does, it's not coming from rejection, it's a limitation of the language itself, not the person speaking it. Our guides are trained to use your pronouns." }
+    }
+  ]
+})} />
+
+<!-- BANNER -->
+<div class="wp-banner">
+  <div class="wp-banner-text"><strong>WPATH 2026 · Mexico City</strong></div>
+  <a href="#register" class="wp-banner-btn">Pre-register, no cost</a>
+</div>
+
+<!-- DISCLAIMER -->
+<div class="wp-disclaimer">
+  Queerness Experiences is an independent company, not affiliated with WPATH.
+</div>
+
+<!-- HERO -->
+<div class="wp-hero">
+  <svg class="wp-hero-sun" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="100" cy="100" r="60" stroke="white" stroke-width="2"/>
+    <circle cx="100" cy="100" r="48" stroke="white" stroke-width="1"/>
+    <circle cx="100" cy="100" r="8" fill="white"/>
+    <line x1="100" y1="20" x2="100" y2="35" stroke="white" stroke-width="2"/>
+    <line x1="100" y1="165" x2="100" y2="180" stroke="white" stroke-width="2"/>
+    <line x1="20" y1="100" x2="35" y2="100" stroke="white" stroke-width="2"/>
+    <line x1="165" y1="100" x2="180" y2="100" stroke="white" stroke-width="2"/>
+    <line x1="43" y1="43" x2="54" y2="54" stroke="white" stroke-width="2"/>
+    <line x1="146" y1="146" x2="157" y2="157" stroke="white" stroke-width="2"/>
+    <line x1="157" y1="43" x2="146" y2="54" stroke="white" stroke-width="2"/>
+    <line x1="54" y1="146" x2="43" y2="157" stroke="white" stroke-width="2"/>
+  </svg>
+  <div class="wp-hero-inner">
+    <div class="wp-hero-eyebrow">Queerness Experiences · WPATH 2026</div>
+    <div class="wp-hero-date">November 7–12, 2026 · Hyatt Regency Mexico City · Polanco</div>
+    <h1 style="margin:0;">
+      <div class="wp-hero-title">Explore</div>
+      <div class="wp-hero-title-sub">Mexico City</div>
+    </h1>
+    <p class="wp-hero-sub">Small-group experiences for WPATH attendees eager to explore Mexico City, created by queer travel experts.</p>
+    <a href="#register" class="wp-hero-btn">Pre-register now, no cost</a>
+    <div class="wp-hero-note">No cost to pre-register · Reserve your interest</div>
+
+    <div class="wp-guide-label" style="text-align:center;margin-bottom:16px;">Creators of these experiences</div>
+    <div class="wp-guides">
+      <div class="wp-guide">
+        <img class="wp-guide-photo" src="/images/wpath-santi-guide.jpg" alt="Santi Solis queer guide Mexico City">
+        <div class="wp-guide-box">
+          <div class="wp-guide-text"><strong>Santi Solis</strong> (they/them), former UCLA wildlife biologist, founder of Queerness Experiences, IGLTA speaker, recently modeled in a FOLX campaign.</div>
+        </div>
+      </div>
+      <div class="wp-guide">
+        <img class="wp-guide-photo" src="/images/wpath-charlie-guide.png" alt="Charlie Pulenta queer guide Mexico City">
+        <div class="wp-guide-box">
+          <div class="wp-guide-text"><strong>Charlie Pulenta</strong>, creator of the Sapphic Calendar for Mexico City and Guadalajara, also runs the queer bazaar.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- WHO WE ARE -->
+<div class="wp-who">
+  <p class="wp-who-eyebrow">Why book with us</p>
+  <h2 class="wp-who-title">Mexico City tours made for queer and trans travelers</h2>
+  <div class="wp-who-tiles">
+    <div class="wp-who-tile"><strong>Made for sapphic, queer and trans travelers</strong><span>One of the few tour companies in the world designing tours around you.</span></div>
+    <div class="wp-who-tile"><strong>Mexican-owned tour operators</strong><span>Small groups, planned routes and bilingual guides. Rated 5.0★ on Google.</span></div>
+    <div class="wp-who-tile"><strong>Planned for you</strong><span>Every stop, ride and meal organized, so you just show up.</span></div>
+    <div class="wp-who-tile"><strong>Fits your conference</strong><span>Steps from the Hyatt or a short ride away. Morning, afternoon or evening.</span></div>
+  </div>
+  <figure class="wp-sponsor">
+    <img src="/images/wpath-2026-supporting-sponsor-sign.jpg" alt="Santi Solis of Queerness Experiences pointing to the Queerness Experiences logo on the WPATH 2026 Supporting Sponsors sign in Mexico City" width="900" height="1200" loading="lazy">
+    <figcaption>Queerness Experiences is listed as a Supporting Sponsor of WPATH 2026. Santi, founder, at the symposium in Mexico City.</figcaption>
+  </figure>
+  <p class="wp-who-text">Queerness Experiences creates tours and group trips for queer and trans people in Mexico City, Tulum and across Latin America. Rated 5.0★ on Google.</p>
+</div>
+
+<!-- RANGE INTRO -->
+<div class="wp-range-intro">
+  <p class="wp-range-title">Experiences</p>
+  <p>From walking distance of the Hyatt, to neighborhoods most visitors never find, every experience fits around your conference schedule.</p>
+  <p class="wp-range-talk">On these tours, we talk about cultural nuance, Mexican ingenuity, and queer and trans activism in Latin America.</p>
+  <p class="wp-range-note">Two tours are confirmed for Thursday, Nov 12, plus a Sapphic, Trans &amp; Non-Binary Brunch on Friday, Nov 13. Spots are still open, and more dates are available upon request through Nov 15.</p>
+</div>
+
+<!-- TOURS -->
+<div class="wp-accordion-wrap" id="wrap-tours">
+<div class="wp-accordion-cards">
+<div class="wp-cards-list">
+
+  <div class="wp-card">
+    <div class="wp-card-photo-wrap">
+      <img class="wp-card-photo" loading="lazy" src="/images/mexico-city-traditional-sweets-market-stall.jpg" alt="Market stall piled with traditional Mexican sweets, candied fruit and snacks in Mexico City">
+      <div class="wp-card-tag">Food walk</div>
+      <div class="wp-card-date">Thu Nov 12</div>
+    </div>
+    <div class="wp-card-body">
+      <div class="wp-card-title">Polanco Walking Food Tour</div>
+      <div class="wp-card-meta">
+        <div class="wp-card-meta-item">📅 Confirmed · Thursday Nov 12, morning · meet between 9:30 and 10 AM</div>
+        <div class="wp-card-meta-item">📍 Polanco · Steps from the conference hotel, all on foot</div>
+        <div class="wp-card-meta-item">⏱ ~2–3 hrs</div>
+        <div class="wp-card-meta-item">🗓 More dates available upon request through Nov 15</div>
+      </div>
+      <p class="wp-card-teaser">Step out of the conference and into a morning of Mexico City's best bites.</p>
+      <input type="checkbox" class="wp-card-toggle-check" id="t10">
+      <label class="wp-card-toggle-label" for="t10"><span class="wp-toggle-icon">+</span><span class="wp-toggle-txt"></span></label>
+      <div class="wp-card-details">
+        <p class="wp-card-desc">Prehispanic flavors and classic Mexican dishes at our favorite Polanco stops, all walking distance from the Hyatt. Your queer tour operator tells you the story behind every bite. You walk back to the conference full, happy, and with new friends.</p>
+        <div class="wp-card-includes">✓ Tastings at every stop &amp; non-alcoholic drink included<br>✓ All on foot, no transport needed</div>
+      </div>
+      <div class="wp-card-footer">
+        <div class="wp-card-price">$150 per person<small>Group rate: $130 per person</small></div>
+        <a href="#register" class="wp-card-btn">Reserve my spot</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wp-card">
+    <div class="wp-card-photo-wrap">
+      <img class="wp-card-photo" loading="lazy" src="/images/wpath-roma-condesa.jpg" alt="Roma Condesa food tour Mexico City" style="object-position: 30% 25%;">
+      <div class="wp-card-tag">Culture</div>
+      <div class="wp-card-date">Thu Nov 12</div>
+    </div>
+    <div class="wp-card-body">
+      <div class="wp-card-title">Roma Market &amp; Queer Dinner Tour</div>
+      <div class="wp-card-meta">
+        <div class="wp-card-meta-item">📅 Confirmed · Thursday Nov 12 · meet at 4:15 PM at Mercado Medellín</div>
+        <div class="wp-card-meta-item">📍 Roma Norte · 30–45 min from hotel</div>
+        <div class="wp-card-meta-item">⏱ ~3.5–4.5 hrs</div>
+        <div class="wp-card-meta-item">🗓 More dates available upon request through Nov 15</div>
+      </div>
+      <p class="wp-card-teaser">A local market, dinner at a very queer restaurant, and the streets of La Roma. Your evening, planned.</p>
+      <input type="checkbox" class="wp-card-toggle-check" id="t2">
+      <label class="wp-card-toggle-label" for="t2"><span class="wp-toggle-icon">+</span><span class="wp-toggle-txt"></span></label>
+      <div class="wp-card-details">
+        <p class="wp-card-desc">We start at Mercado Medellín, where you taste what locals shop for and cook with. Then we sit down to dinner at one of Roma's most queer restaurants, and finish by walking La Roma's tree-lined streets, courtyards and corners most visitors never find.</p>
+        <div class="wp-card-includes">✓ Market tastings, a sit-down dinner &amp; non-alcoholic drink included<br>✓ Transport between stops included</div>
+      </div>
+      <div class="wp-card-footer">
+        <div class="wp-card-price">$150 per person<small>Group rate: $130 per person</small></div>
+        <a href="#register" class="wp-card-btn">Reserve my spot</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wp-card">
+    <div class="wp-card-photo-wrap">
+      <img class="wp-card-photo" loading="lazy" src="/images/wpath-sapphic-shopping.jpeg" alt="Sapphic, trans and non-binary brunch tour Mexico City">
+      <div class="wp-card-tag">Sapphic tour</div>
+      <div class="wp-card-date">Fri Nov 13</div>
+    </div>
+    <div class="wp-card-body">
+      <div class="wp-card-title">Sapphic, Trans &amp; Non-Binary Brunch</div>
+      <div class="wp-card-meta">
+        <div class="wp-card-meta-item">📅 Friday Nov 13 · Morning, around 10:30 AM (day after the conference)</div>
+        <div class="wp-card-meta-item">📍 Mexico City · Spot shared when you reserve</div>
+        <div class="wp-card-meta-item">⏱ ~2–3 hrs</div>
+        <div class="wp-card-meta-item">🗓 More dates available upon request through Nov 15</div>
+      </div>
+      <p class="wp-card-teaser">The conference is over. You're not ready to go home. The send-off you deserve.</p>
+      <input type="checkbox" class="wp-card-toggle-check" id="t5">
+      <label class="wp-card-toggle-label" for="t5"><span class="wp-toggle-icon">+</span><span class="wp-toggle-txt"></span></label>
+      <div class="wp-card-details">
+        <p class="wp-card-desc">Eat, shop, and explore with the sapphic, trans and non-binary people of the symposium, guided by queer tour operators who know exactly where to go. The morning after the conference ends, before you fly home.</p>
+        <div class="wp-card-includes">✓ Brunch &amp; non-alcoholic beverages included<br>✓ Transport between stops included</div>
+      </div>
+      <div class="wp-card-footer">
+        <div class="wp-card-price">$60 per person<small>Sliding scale available</small></div>
+        <a href="#register" class="wp-card-btn">Reserve my spot</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wp-card">
+    <div class="wp-card-photo-wrap">
+      <img class="wp-card-photo" loading="lazy" src="/images/wpath-cooking-class.jpg" alt="Private tour in Mexico City with a queer guide" style="object-position: center 40%;">
+      <div class="wp-card-tag">Custom</div>
+      <div class="wp-card-date">Nov 10–15</div>
+    </div>
+    <div class="wp-card-body">
+      <div class="wp-card-title">Custom Tour</div>
+      <div class="wp-card-meta">
+        <div class="wp-card-meta-item">📅 You pick the day, Nov 10–15</div>
+        <div class="wp-card-meta-item">📍 The neighborhood you choose · Roma, Condesa, Coyoacán, the Centro</div>
+        <div class="wp-card-meta-item">⏱ You choose the length</div>
+        <div class="wp-card-meta-item">🗓 Available through Nov 15</div>
+      </div>
+      <p class="wp-card-teaser">Your day, your neighborhood, your pace, with a queer guide beside you.</p>
+      <input type="checkbox" class="wp-card-toggle-check" id="t11">
+      <label class="wp-card-toggle-label" for="t11"><span class="wp-toggle-icon">+</span><span class="wp-toggle-txt"></span></label>
+      <div class="wp-card-details">
+        <p class="wp-card-desc">Tell us what you want to see, eat or feel, and we build the day around you and your group. A market, a mural walk, a long lunch, an afternoon in Coyoacán. Priced for your group, with sliding scale and group rates available.</p>
+        <div class="wp-card-includes">✓ Planned around you<br>✓ Tell us your idea in the form below</div>
+      </div>
+      <div class="wp-card-footer">
+        <div class="wp-card-price">Priced for your group<small>Sliding scale and group rates available</small></div>
+        <a href="#register" class="wp-card-btn">Reserve my spot</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+<p class="wp-sliding"><strong>Sliding scale and group rates available.</strong> Cost should never keep a queer or trans traveler from the table. Write us what works for you.</p>
+</div>
+</div>
+
+<!-- SITES WE RECOMMEND -->
+<section class="wp-recs" aria-label="Mexico City sites we recommend">
+  <p class="wp-who-eyebrow">Sites we recommend</p>
+  <h2 class="wp-who-title">Five places in Mexico City worth your free afternoon</h2>
+  <div class="wp-who-tiles wp-recs-tiles">
+    <div class="wp-who-tile"><strong>Chapultepec Castle</strong><span>The hilltop castle that was home to Mexico's emperor and empress in the 1860s, with city views from the terraces.</span></div>
+    <div class="wp-who-tile"><strong>Chapultepec Park</strong><span>The Bosque de Chapultepec: a forest inside one of Latin America's largest cities, where local families spend their weekends.</span></div>
+    <div class="wp-who-tile"><strong>National Museum of Anthropology</strong><span>Inside Chapultepec Park. Home to the Aztec Sun Stone, and big enough to fill 2–3 hours.</span></div>
+    <div class="wp-who-tile"><strong>Frida Kahlo Museum</strong><span>The Blue House in Coyoacán where Frida was born, painted and lived. Book tickets ahead; they sell out.</span></div>
+    <div class="wp-who-tile"><strong>Templo Mayor</strong><span>The Aztec temple ruins in the middle of downtown, right beside the Zócalo and the cathedral.</span></div>
+  </div>
+  <p class="wp-who-text">The first three are all inside Chapultepec, so you can see the castle, walk the park and visit the museum in one free afternoon. Want a local to point you to the best hour to go? Ask us when you pre-register.</p>
+</section>
+
+<!-- ALSO BY QUEERNESS EXPERIENCES -->
+<section class="wp-retreat" id="retreats" aria-label="Free Tulum guidebook for WPATH attendees">
+  <div class="wp-retreat-inner">
+    <img class="wp-retreat-logo" src="/images/wpath-logo.png" alt="Queerness Experiences" width="52" height="52">
+    <div class="wp-retreat-eyebrow">Also by Queerness Experiences</div>
+    <h2 class="wp-retreat-title">Planning your next vacation in Mexico?</h2>
+    <p class="wp-retreat-sub">Queerness Experiences has a complete Tulum guidebook with recommendations: beach clubs, cenotes, and our favorite restaurants. WPATH attendees get it free. Leave your email and I'll send you your code.</p>
+    <div class="wp-retreat-chips">
+      <span>Beach clubs</span><span>Cenotes</span><span>Favorite restaurants</span>
+    </div>
+    <form class="wp-retreat-form" name="wpath-guidebook" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="wpath-guidebook">
+      <p class="wp-retreat-hp"><label>Leave this empty <input name="bot-field"></label></p>
+      <label class="wp-retreat-label" for="retreat-email">Want the free Tulum guidebook?</label>
+      <div class="wp-retreat-row">
+        <input id="retreat-email" class="wp-retreat-input" type="email" name="email" placeholder="Your email" required autocomplete="email">
+        <button class="wp-retreat-btn" type="submit">Send me my free code</button>
+      </div>
+      <p class="wp-retreat-msg" role="status" hidden>Thank you! I'll email you your free code for the guidebook.</p>
+    </form>
+    <a class="wp-retreat-link" href="/guidebook/">See what's inside →</a>
+    <p class="wp-retreat-help">Want to meet up, have a question, or need a recommendation while you're in Mexico City or Tulum? <a href="mailto:info@queernessexperiences.com">Reach out to me anytime</a>.</p>
+  </div>
+</section>
+<MediaStrip items={stripTulum} id="strip-wpath-tulum" label="Moments from our queer group trips in Tulum" />
+
+<!-- CTA STRIP -->
+<div class="wp-cta-strip">
+  <div class="wp-cta-strip-eyebrow">Ready to explore?</div>
+  <div class="wp-cta-strip-title">Reserve your spot below</div>
+  <div class="wp-cta-strip-sub">No cost to pre-register · I reply within <span data-reply>24 to 48 hours</span> · Spots still open for Nov 12 and 13</div>
+  <a href="#register" class="wp-cta-strip-btn">Pre-register now, no cost</a>
+</div>
+
+<!-- FAQ -->
+<div class="wp-faq">
+  <div class="wp-faq-eyebrow">Questions</div>
+  <div class="wp-faq-title">Frequently asked</div>
+
+  <div class="wp-faq-item">
+    <input type="checkbox" id="wf1" class="wp-faq-toggle">
+    <label for="wf1" class="wp-faq-question">Are these experiences welcoming for trans attendees?<span class="wp-faq-icon">+</span></label>
+    <div class="wp-faq-answer">Every vendor and venue we work with is vetted for queer and trans inclusion. These experiences are built by and for our community, trans attendees are not just welcome, they're who we had in mind when designing every experience.</div>
+  </div>
+  <div class="wp-faq-item">
+    <input type="checkbox" id="wf-min" class="wp-faq-toggle">
+    <label for="wf-min" class="wp-faq-question">Is there still space on the tours?<span class="wp-faq-icon">+</span></label>
+    <div class="wp-faq-answer">Yes. Spots are open for the Polanco Walking Food Tour and the Roma Market &amp; Queer Dinner Tour on Thursday Nov 12, and for the Sapphic, Trans &amp; Non-Binary Brunch on Friday Nov 13. More dates are available upon request through Nov 15, and we can plan a custom tour for your group.</div>
+  </div>
+  <div class="wp-faq-item">
+    <input type="checkbox" id="wf2" class="wp-faq-toggle">
+    <label for="wf2" class="wp-faq-question">When do I pay?<span class="wp-faq-icon">+</span></label>
+    <div class="wp-faq-answer">Nothing is due when you fill out the form. We reply within hours with a booking link to pay and lock in your spot. Sliding scale and group rates are available, just ask.</div>
+  </div>
+  <div class="wp-faq-item">
+    <input type="checkbox" id="wf3" class="wp-faq-toggle">
+    <label for="wf3" class="wp-faq-question">Are these tours only for WPATH attendees?<span class="wp-faq-icon">+</span></label>
+    <div class="wp-faq-answer">The daytime tours are exclusively for WPATH 2026 attendees.</div>
+  </div>
+  <div class="wp-faq-item">
+    <input type="checkbox" id="wf4" class="wp-faq-toggle">
+    <label for="wf4" class="wp-faq-question">What's included in the price?<span class="wp-faq-icon">+</span></label>
+    <div class="wp-faq-answer">All tours include food or tastings, a non-alcoholic drink, and transportation between stops once the tour begins. Getting to the meeting point is your responsibility, we'll send exact location and logistics once your spot is confirmed.</div>
+  </div>
+  <div class="wp-faq-item">
+    <input type="checkbox" id="wf5" class="wp-faq-toggle">
+    <label for="wf5" class="wp-faq-question">What if my conference schedule changes?<span class="wp-faq-icon">+</span></label>
+    <div class="wp-faq-answer">We understand conference schedules can shift. More dates are available upon request through Nov 15, so if your schedule changes we'll move you to another day. Reach out as soon as you know and we will work something out.</div>
+  </div>
+  <div class="wp-faq-item">
+    <input type="checkbox" id="wf6" class="wp-faq-toggle">
+    <label for="wf6" class="wp-faq-question">What is the cancellation policy?<span class="wp-faq-icon">+</span></label>
+    <div class="wp-faq-answer">Full refund if cancelled more than 2 weeks in advance. 50% refund between 1 and 2 weeks before the tour. Non-refundable under 1 week.</div>
+  </div>
+  <div class="wp-faq-item">
+    <input type="checkbox" id="wf7" class="wp-faq-toggle">
+    <label for="wf7" class="wp-faq-question">Can I follow you on Instagram?<span class="wp-faq-icon">+</span></label>
+    <div class="wp-faq-answer">Yes, follow us at @queerness_experiences_tulum for behind-the-scenes content, tour updates, and queer travel inspiration from Mexico.</div>
+  </div>
+  <div class="wp-faq-item">
+    <input type="checkbox" id="wf8" class="wp-faq-toggle">
+    <label for="wf8" class="wp-faq-question">Will I be misgendered in Spanish?<span class="wp-faq-icon">+</span></label>
+    <div class="wp-faq-answer">The people and venues we work with are intrinsically inclusive, genuinely trans-friendly and welcoming, not just tolerant. But Spanish is such a heavily gendered language that gender is built into nearly every other word, so misgendering can still happen even with people who are fully accepting. When it does, it's not coming from rejection, it's a limitation of the language itself, not the person speaking it. Our guides are trained to use your pronouns.</div>
+  </div>
+</div>
+
+<!-- HOW IT WORKS + REGISTRATION FORM -->
+<div class="wp-how" id="register">
+  <div class="wp-how-inner">
+    <div class="wp-how-eyebrow">The process</div>
+    <div class="wp-how-title">How pre-registration works</div>
+    <div class="wp-how-steps">
+      <div class="wp-how-step">
+        <div class="wp-how-num">01</div>
+        <div class="wp-how-step-content">
+          <div class="wp-how-step-title">Fill out the form below</div>
+          <div class="wp-how-step-sub">No cost, no payment required. Tell us which experiences you want, your dates, and your group size.</div>
+        </div>
+      </div>
+      <div class="wp-how-step">
+        <div class="wp-how-num">02</div>
+        <div class="wp-how-step-content">
+          <div class="wp-how-step-title">We confirm your group</div>
+          <div class="wp-how-step-sub">We reply within hours to confirm your spot and send the booking link.</div>
+        </div>
+      </div>
+      <div class="wp-how-step">
+        <div class="wp-how-num">03</div>
+        <div class="wp-how-step-content">
+          <div class="wp-how-step-title">Pay to lock in your place</div>
+          <div class="wp-how-step-sub">Groups are small and fill up fast. Pre-registering early puts you first in line.</div>
+        </div>
+      </div>
+    </div>
+
+    <form class="wp-form" name="wpath-2026" method="POST" data-netlify="true" action="/wpath-2026-thank-you">
+      <input type="hidden" name="form-name" value="wpath-2026" />
+      <input type="hidden" name="source" value="WPATH2026" />
+      <div class="wp-form-row">
+        <div><label class="wp-fl">First name</label><input class="wp-fi" type="text" name="first-name" required></div>
+        <div><label class="wp-fl">Last name</label><input class="wp-fi" type="text" name="last-name" required></div>
+      </div>
+      <div><label class="wp-fl">Pronouns</label><input class="wp-fi" type="text" name="pronouns"></div>
+      <div><label class="wp-fl">Email</label><input class="wp-fi" type="email" name="email" required></div>
+      <div><label class="wp-fl">WhatsApp (include country code)</label><input class="wp-fi" type="tel" name="whatsapp" required></div>
+      <div>
+        <label class="wp-fl">Tours: pick a date. Leave blank if not interested</label>
+        <div class="wp-exp-list">
+          <div class="wp-exp-row">
+            <span class="wp-exp-name-flat">Polanco Walking Food Tour</span>
+            <select class="wp-fi wp-exp-select" name="date-polanco-food">
+              <option value="">Not interested</option>
+              <option value="Thu Nov 12, morning (meet 9:30 to 10 AM)">Thu Nov 12, morning (meet 9:30 to 10 AM)</option>
+              <option value="other">Other date (tell us below)</option>
+            </select>
+          </div>
+          <div class="wp-exp-other" data-other-for="date-polanco-food" hidden><input class="wp-fi" type="text" name="date-polanco-food-other" placeholder="What date would work for you?"></div>
+
+          <div class="wp-exp-row">
+            <span class="wp-exp-name-flat">Roma Market &amp; Queer Dinner Tour</span>
+            <select class="wp-fi wp-exp-select" name="date-roma-condesa">
+              <option value="">Not interested</option>
+              <option value="Thu Nov 12, 4:15 PM at Mercado Medellín">Thu Nov 12, 4:15 PM at Mercado Medellín</option>
+              <option value="other">Other date (tell us below)</option>
+            </select>
+          </div>
+          <div class="wp-exp-other" data-other-for="date-roma-condesa" hidden><input class="wp-fi" type="text" name="date-roma-condesa-other" placeholder="What date would work for you?"></div>
+
+          <div class="wp-exp-row">
+            <span class="wp-exp-name-flat">Sapphic, Trans &amp; Non-Binary Brunch</span>
+            <select class="wp-fi wp-exp-select" name="date-sapphic-shopping">
+              <option value="">Not interested</option>
+              <option value="Fri Nov 13, morning (around 10:30 AM)">Fri Nov 13, morning (around 10:30 AM)</option>
+              <option value="other">Other date (tell us below)</option>
+            </select>
+          </div>
+          <div class="wp-exp-other" data-other-for="date-sapphic-shopping" hidden><input class="wp-fi" type="text" name="date-sapphic-shopping-other" placeholder="What date would work for you?"></div>
+
+          <div class="wp-exp-row">
+            <span class="wp-exp-name-flat">Custom Tour</span>
+            <select class="wp-fi wp-exp-select" name="date-custom">
+              <option value="">Not interested</option>
+              <option value="other">Yes, tell us your idea and day below</option>
+            </select>
+          </div>
+          <div class="wp-exp-other" data-other-for="date-custom" hidden><input class="wp-fi" type="text" name="date-custom-other" placeholder="What day and what would you love to do?"></div>
+        </div>
+        <p class="wp-exp-hint">Spots are still open. More dates are available upon request through Nov 15, just pick "Other date" and tell us the day. Sliding scale and group rates available.</p>
+      </div>
+
+      <div class="wp-form-row">
+        <div>
+          <label class="wp-fl">How many people in your group, including you?</label>
+          <select class="wp-fi wp-exp-select" name="group-size" required>
+            <option value="" disabled selected>Choose one</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9+">9+</option>
+          </select>
+        </div>
+      </div>
+      <div><label class="wp-fl">Group member names (optional)</label><textarea class="wp-fi" name="group-members" rows="2" placeholder="If you know who's joining you, list names here"></textarea></div>
+      <div><label class="wp-fl">Any special interests? Please also let us know about any dietary restrictions or allergies (optional)</label><textarea class="wp-fi" name="message" rows="3"></textarea></div>
+      <button type="submit" class="wp-how-cta-btn" style="border:none;cursor:pointer;">Pre-register, no cost</button>
+    </form>
+    <script>
+      document.querySelectorAll('.wp-exp-select[name^="date-"]').forEach(function(sel){
+        sel.addEventListener('change', function(){
+          var other = document.querySelector('[data-other-for="' + sel.name + '"]');
+          if (other) other.hidden = sel.value !== 'other';
+        });
+      });
+    </script>
+  </div>
+</div>
+
+<script is:inline>
+  // Reply time: 24 to 48 hours normally, "2 to 4 hours" only during WPATH week (Nov 10-15, 2026)
+  (function () {
+    var d = new Date();
+    if (d.getFullYear() === 2026 && d.getMonth() === 10 && d.getDate() >= 10 && d.getDate() <= 15) {
+      document.querySelectorAll('[data-reply]').forEach(function (e) { e.textContent = '2 to 4 hours'; });
+    }
+  })();
+</script>
+</Layout>
+
+<style is:global>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap');
+
+  .wp-banner, .wp-hero, .wp-who, .wp-recs, .wp-tulum-strip, .wp-retreat, .wp-range-intro, .wp-section-label, .wp-cards-list, .wp-card, .wp-cta-strip, .wp-faq, .wp-how, .wp-form {
+    --wblue: #2e3f52; --wblue-dark: #1e2d3d; --wblue-mid: #3d5068;
+    --wbrass: #b8924a; --wbrass-light: #d4b06e; --wbrass-pale: #f0e6d3;
+    --wcopper: #9e5a3a; --wcopper-light: #c07a52;
+    --wcream: #f2ede4; --wcream-dark: #e8e0d4;
+    --wmahogany: #2a1810; --wcobalt: #1e3a5f;
+    --wink: #1c1410; --wink-light: #3d3530; --wmuted: #7a6e66;
+    --wborder: #d4c9b8; --wwhite: #faf6f0;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .wp-banner{position:sticky;top:52px;z-index:90;background:var(--wblue-dark);padding:11px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:2px solid var(--wbrass);}
+  .wp-banner-text{font-size:14.5px;color:rgba(255,255,255,0.75);letter-spacing:0.3px;}
+  .wp-banner-text strong{color:var(--wbrass-light);font-weight:500;}
+  .wp-banner-btn{display:inline-block;background:var(--wbrass);color:var(--wmahogany);padding:8px 18px;border-radius:2px;font-size:13.5px;font-weight:500;letter-spacing:1.5px;text-decoration:none;text-transform:uppercase;white-space:nowrap;flex-shrink:0;}
+
+  .wp-disclaimer{background:var(--wcream-dark);border-bottom:1px solid var(--wborder);padding:10px 20px;text-align:center;font-size:13.5px;color:var(--wmuted);}
+
+  .wp-hero{background:var(--wblue);position:relative;overflow:hidden;padding:52px 24px 48px;}
+  .wp-hero-sun{position:absolute;right:-40px;top:-40px;width:280px;height:280px;opacity:0.06;pointer-events:none;}
+  .wp-hero::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:var(--wcobalt);}
+  .wp-hero-inner{max-width:640px;margin:0 auto;position:relative;z-index:1;}
+  .wp-hero-eyebrow{font-size:12.5px;letter-spacing:3px;text-transform:uppercase;color:var(--wbrass-light);margin-bottom:6px;}
+  .wp-hero-date{font-size:14.5px;color:rgba(255,255,255,0.45);letter-spacing:1px;text-transform:uppercase;margin-bottom:28px;}
+  .wp-hero-title{font-family:'Cormorant Garamond',serif;font-size:clamp(52px,14vw,88px);font-weight:300;color:var(--wwhite);line-height:0.95;margin-bottom:4px;letter-spacing:-1px;}
+  .wp-hero-title-sub{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,8vw,52px);font-weight:300;font-style:italic;color:var(--wbrass-light);line-height:1.1;margin-bottom:28px;}
+  .wp-hero-sub{font-size:18px;color:rgba(255,255,255,0.65);font-weight:300;line-height:1.8;max-width:420px;margin-bottom:36px;}
+  .wp-hero-btn{display:block;background:var(--wbrass);color:var(--wmahogany);padding:16px 32px;border-radius:2px;font-size:14.5px;font-weight:500;letter-spacing:2px;text-decoration:none;text-transform:uppercase;margin-bottom:12px;text-align:center;max-width:320px;}
+  .wp-hero-note{font-size:14.5px;color:rgba(255,255,255,0.4);font-style:italic;margin-bottom:40px;}
+  .wp-guides{display:flex;flex-direction:row;gap:24px;padding-top:24px;border-top:1px solid rgba(255,255,255,0.1);flex-wrap:wrap;justify-content:center;}
+  .wp-guide{display:flex;flex-direction:column;align-items:center;gap:14px;flex:1;min-width:180px;max-width:240px;}
+  .wp-guide-photo{width:140px;height:140px;border-radius:50%;object-fit:cover;object-position:center top;flex-shrink:0;border:3px solid var(--wbrass);box-shadow:0 6px 16px rgba(0,0,0,0.35);}
+  .wp-guide-box{background:rgba(255,255,255,0.06);border:1px solid rgba(184,146,74,0.35);border-radius:4px;padding:16px 18px;text-align:center;}
+  .wp-guide-label{font-size:11.5px;letter-spacing:2px;text-transform:uppercase;color:var(--wbrass);margin-bottom:2px;}
+  .wp-guide-text{font-size:14.5px;color:rgba(255,255,255,0.75);line-height:1.5;font-weight:300;}
+  .wp-guide-text strong{color:rgba(255,255,255,0.85);font-weight:500;}
+
+  .wp-retreat{background:linear-gradient(160deg,var(--wblue-dark) 0%,var(--wblue) 60%,#3a2a3d 100%);border-top:3px solid var(--wbrass);padding:48px 24px;text-align:center;}
+  .wp-retreat-inner{max-width:620px;margin:0 auto;}
+  .wp-retreat-logo{width:52px;height:52px;object-fit:contain;margin:0 auto 14px;display:block;}
+  .wp-retreat-eyebrow{font-size:12.5px;letter-spacing:3px;text-transform:uppercase;color:var(--wbrass-light);margin-bottom:10px;}
+  .wp-retreat .wp-retreat-title{color:#fff !important;text-transform:none;letter-spacing:-0.5px;-webkit-text-stroke:0;font-family:'Cormorant Garamond',serif;font-size:clamp(34px,8vw,52px);font-weight:300;font-style:italic;color:#fff;line-height:1.05;margin:0 0 14px;}
+  .wp-retreat-sub{font-size:17px;line-height:1.7;color:rgba(255,255,255,0.78);font-weight:300;margin:0 auto 18px;max-width:520px;}
+  .wp-retreat-chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:26px;}
+  .wp-retreat-chips span{border:1px solid rgba(212,176,110,0.6);color:var(--wbrass-light);border-radius:999px;padding:5px 14px;font-size:13.5px;letter-spacing:0.5px;}
+  .wp-retreat-form{background:rgba(255,255,255,0.07);border:1px solid rgba(212,176,110,0.35);border-radius:4px;padding:22px 18px;margin:0 auto 18px;text-align:left;}
+  .wp-retreat-hp{position:absolute;left:-9999px;}
+  .wp-retreat-label{display:block;font-family:'Cormorant Garamond',serif;font-size:24px;color:#fff;margin-bottom:12px;text-align:center;}
+  .wp-retreat-row{display:flex;flex-direction:column;gap:10px;}
+  .wp-retreat-input{width:100%;padding:14px 16px;border-radius:2px;border:1px solid rgba(255,255,255,0.35);background:rgba(255,255,255,0.95);font-size:16px;font-family:inherit;color:var(--wmahogany);box-sizing:border-box;}
+  .wp-retreat-btn{background:var(--wbrass);color:var(--wmahogany);border:0;border-radius:2px;padding:15px 24px;font-size:14px;font-weight:500;letter-spacing:2px;text-transform:uppercase;cursor:pointer;font-family:inherit;}
+  .wp-retreat-btn:hover{background:var(--wbrass-light);}
+  .wp-retreat-msg{margin:12px 0 0;text-align:center;color:var(--wbrass-light);font-size:16px;}
+  .wp-retreat-help{margin:22px auto 0;max-width:520px;font-size:15.5px;line-height:1.6;color:rgba(255,255,255,0.78);}
+  .wp-retreat-help a{color:var(--wbrass-light);text-decoration:none;border-bottom:1px solid var(--wbrass);}
+  .wp-retreat-link{font-size:14.5px;color:var(--wbrass-light);text-decoration:none;border-bottom:1px solid var(--wbrass);}
+  @media(min-width:720px){.wp-retreat{padding:64px 48px;}.wp-retreat-row{flex-direction:row;}.wp-retreat-input{flex:1;}.wp-retreat-btn{white-space:nowrap;}}
+  .wp-tulum-strip{background:var(--wblue-dark);border-top:1px solid rgba(255,255,255,0.08);padding:14px 24px;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;text-align:center;}
+  .wp-tulum-strip-text{font-size:16px;color:rgba(255,255,255,0.6);}
+  .wp-tulum-strip-text strong{color:rgba(255,255,255,0.85);}
+  .wp-tulum-strip-link{font-size:14.5px;color:var(--wbrass-light);text-decoration:none;white-space:nowrap;border-bottom:1px solid rgba(184,146,74,0.3);padding-bottom:1px;}
+
+  .wp-who{background:var(--wwhite);border-bottom:1px solid var(--wborder);padding:32px 20px 28px;text-align:center;}
+  .wp-who-eyebrow{font-size:12.5px;letter-spacing:2px;text-transform:uppercase;color:var(--wbrass);font-weight:600;margin:0 0 8px;}
+  .wp-who-title{font-family:'Cormorant Garamond',serif;font-size:clamp(30px,8vw,42px);font-weight:600;color:var(--wblue);line-height:1.15;margin:0 auto 20px;max-width:640px;}
+  .wp-who-tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:760px;margin:0 auto 20px;text-align:left;}
+  .wp-who-tile{background:var(--wcream);border:1px solid var(--wborder);border-top:3px solid var(--wbrass);border-radius:4px;padding:14px 12px;}
+  .wp-who-tile strong{display:block;font-size:15.5px;color:var(--wblue);line-height:1.3;margin-bottom:6px;}
+  .wp-who-tile span{display:block;font-size:14.5px;color:var(--wink-light);line-height:1.5;}
+  .wp-sponsor{margin:28px auto 24px;max-width:340px;}
+  .wp-sponsor img{width:100%;height:auto;border-radius:12px;display:block;}
+  .wp-sponsor figcaption{font-size:14px;line-height:1.5;color:var(--wmuted);margin-top:10px;}
+  .wp-who-text{font-size:16px;line-height:1.6;color:var(--wmuted);max-width:620px;margin:0 auto 6px;}
+  @media(min-width:720px){.wp-who-tiles{grid-template-columns:repeat(4,1fr);}.wp-recs-tiles{grid-template-columns:repeat(3,1fr);}}
+  .wp-recs{background:var(--wwhite);border-bottom:1px solid var(--wborder);padding:32px 20px 28px;text-align:center;}
+  .wp-range-intro{background:var(--wcream-dark);border-bottom:1px solid var(--wborder);padding:32px 24px 24px;text-align:center;}
+  .wp-range-title{font-family:'Cormorant Garamond',serif;font-size:clamp(48px,11vw,72px);font-weight:300;letter-spacing:-1px;color:var(--wblue);margin-bottom:14px;}
+  .wp-range-intro p.wp-range-note{font-size:15px;font-style:italic;}
+  .wp-range-intro p.wp-range-talk{font-weight:700 !important;color:var(--wblue) !important;}
+  .wp-range-intro p:last-child{margin-bottom:0;}
+  .wp-sizes{max-width:560px;margin:0 auto;text-align:left;}
+  .wp-sizes-toggle{position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none;}
+  .wp-sizes-label{display:inline-block;font-size:15px;font-weight:700;color:var(--wblue);border-bottom:2px solid var(--wbrass);padding-bottom:2px;cursor:pointer;}
+  .wp-sizes-label .ws-close{display:none;}
+  .wp-sizes-toggle:checked + .wp-sizes-label .ws-open{display:none;}
+  .wp-sizes-toggle:checked + .wp-sizes-label .ws-close{display:inline;}
+  .wp-sizes-body{display:none;margin-top:12px;}
+  .wp-sizes-toggle:checked ~ .wp-sizes-body{display:block;}
+  .wp-range-intro .wp-sizes-body p{font-size:17px;color:var(--wmahogany);font-weight:400;line-height:1.55;margin:0 0 10px;border-left:3px solid var(--wbrass);padding:2px 0 2px 14px;}
+  .wp-range-intro p:not(.wp-range-title){font-size:18px;color:var(--wmahogany);font-weight:400;line-height:1.6;max-width:560px;margin:0 auto 14px;text-align:left;border-left:3px solid var(--wbrass);padding:2px 0 2px 16px;}
+
+  .wp-section-label{background:var(--wcream);border-top:4px solid var(--wblue);border-bottom:1px solid var(--wborder);padding:32px 24px 28px;display:flex;align-items:flex-start;justify-content:space-between;gap:16px;}
+  .wp-section-label-title{font-family:'Cormorant Garamond',serif;font-size:clamp(40px,10vw,72px);font-weight:300;color:var(--wblue);letter-spacing:-2px;line-height:1;}
+  .wp-section-label-count{font-size:14.5px;color:var(--wmuted);letter-spacing:0.5px;padding-top:6px;}
+  .wp-section-label-cta{font-size:13.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--wbrass);margin-top:8px;font-weight:500;display:none;}
+  .wp-accordion-arrow{font-size:25.5px;color:var(--wbrass);transition:transform 0.3s ease;line-height:1;flex-shrink:0;padding-top:6px;}
+  .wp-accordion-cards{overflow:hidden;}
+  #wrap-tours .wp-accordion-cards{max-height:none !important;overflow:visible;}
+
+  .wp-card-teaser{font-size:17px;color:var(--wmuted);line-height:1.7;margin-bottom:12px;font-weight:300;font-style:italic;}
+  .wp-card-toggle-check{position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none;}
+  .wp-card-toggle-label{display:inline-flex;align-items:center;gap:6px;font-size:14.5px;color:var(--wbrass);cursor:pointer;margin-bottom:14px;font-weight:500;letter-spacing:0.5px;border-bottom:1px solid rgba(184,146,74,0.3);padding-bottom:2px;}
+  .wp-toggle-icon{font-size:19.5px;line-height:1;transition:transform 0.25s;font-weight:300;}
+  .wp-card-toggle-check:checked ~ .wp-card-toggle-label .wp-toggle-icon{transform:rotate(45deg);}
+  .wp-card-toggle-check:checked ~ .wp-card-toggle-label .wp-toggle-txt::after{content:'Less';}
+  .wp-card-toggle-label .wp-toggle-txt::after{content:'More details';}
+  .wp-card-details{max-height:0;overflow:hidden;transition:max-height 0.35s ease;}
+  .wp-card-toggle-check:checked ~ .wp-card-details{max-height:300px;}
+
+  .wp-cards-list{display:flex;flex-direction:column;gap:16px;background:var(--wcream);padding:16px;}
+  .wp-card{background:var(--wwhite);border:1px solid var(--wborder);border-radius:4px;overflow:hidden;position:relative;box-shadow:0 2px 8px rgba(0,0,0,0.06);}
+  .wp-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--wbrass) 0%,var(--wbrass-light) 100%);}
+  .wp-card-photo-wrap{position:relative;width:100%;aspect-ratio:1/1;overflow:hidden;background:var(--wblue);}
+  .wp-card-photo{width:100%;height:100%;object-fit:cover;display:block;}
+  .wp-card-tag{position:absolute;bottom:12px;left:12px;max-width:56%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:rgba(30,29,24,0.82);color:rgba(255,255,255,0.9);font-size:10px;letter-spacing:1px;text-transform:uppercase;padding:5px 9px;border-radius:1px;}
+  .wp-card-date{position:absolute;bottom:12px;right:12px;max-width:34%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:var(--wbrass);color:var(--wmahogany);font-size:11.5px;font-weight:500;letter-spacing:0.5px;padding:5px 9px;border-radius:1px;}
+  .wp-card-body{padding:20px 20px 24px;}
+  .wp-card-title{font-family:'Cormorant Garamond',serif;font-size:27.5px;font-weight:600;color:var(--wblue);line-height:1.2;margin-bottom:12px;}
+  .wp-card-meta{display:flex;flex-direction:column;gap:4px;margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid var(--wborder);}
+  .wp-card-meta-item{font-size:16px;color:var(--wmuted);line-height:1.4;}
+  .wp-card-desc{font-size:17px;color:var(--wink-light);line-height:1.8;margin-bottom:16px;font-weight:300;}
+  .wp-card-includes{font-size:14.5px;color:var(--wcopper);line-height:1.7;margin-bottom:18px;font-weight:400;}
+  .wp-card-pending{font-size:14.5px;color:var(--wcopper);font-style:italic;margin-bottom:10px;}
+  .wp-card-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+  .wp-card-price{font-family:'Cormorant Garamond',serif;font-size:23.5px;font-weight:600;color:var(--wblue);line-height:1.2;}
+  .wp-card-price small{display:block;font-family:'DM Sans',sans-serif;font-size:13.5px;color:var(--wmuted);font-weight:300;}
+  .wp-card-btn{display:inline-block;background:var(--wblue);color:var(--wwhite);padding:13px 22px;border-radius:2px;font-size:13.5px;font-weight:500;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;white-space:nowrap;}
+
+  .wp-cta-strip{background:var(--wblue);border-top:3px solid var(--wbrass);padding:36px 24px;text-align:center;}
+  .wp-cta-strip-eyebrow{font-size:12.5px;letter-spacing:3px;text-transform:uppercase;color:var(--wbrass);margin-bottom:10px;}
+  .wp-cta-strip-title{font-family:'Cormorant Garamond',serif;font-size:33.5px;font-weight:300;color:var(--wwhite);margin-bottom:6px;font-style:italic;}
+  .wp-cta-strip-sub{font-size:17px;color:rgba(255,255,255,0.55);margin-bottom:24px;font-weight:300;}
+  .wp-cta-strip-btn{display:inline-block;background:var(--wbrass);color:var(--wmahogany);padding:16px 36px;border-radius:2px;font-size:13.5px;font-weight:500;letter-spacing:2px;text-transform:uppercase;text-decoration:none;width:100%;max-width:320px;}
+
+  .wp-faq{background:var(--wcream-dark);padding:48px 24px;}
+  .wp-faq-eyebrow{font-size:12.5px;letter-spacing:3px;text-transform:uppercase;color:var(--wbrass);margin-bottom:8px;}
+  .wp-faq-title{font-family:'Cormorant Garamond',serif;font-size:31.5px;font-weight:400;color:var(--wblue);margin-bottom:32px;}
+  .wp-faq-item{border-top:1px solid var(--wborder);}
+  .wp-faq-item:last-child{border-bottom:1px solid var(--wborder);}
+  .wp-faq-toggle{position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none;}
+  .wp-faq-question{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;cursor:pointer;font-size:18px;font-weight:500;color:var(--wink);line-height:1.4;}
+  .wp-faq-icon{font-size:23.5px;color:var(--wbrass);flex-shrink:0;transition:transform 0.25s;line-height:1;font-weight:300;}
+  .wp-faq-toggle:checked ~ .wp-faq-question .wp-faq-icon{transform:rotate(45deg);}
+  .wp-faq-answer{font-size:17px;color:var(--wink-light);line-height:1.8;max-height:0;overflow:hidden;transition:max-height 0.35s ease;font-weight:300;}
+  .wp-faq-toggle:checked ~ .wp-faq-answer{max-height:300px;padding-bottom:20px;}
+
+  .wp-how{background:var(--wblue);padding:52px 24px 56px;position:relative;}
+  .wp-how::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:var(--wcobalt);}
+  .wp-how-inner{max-width:640px;margin:0 auto;}
+  .wp-how-eyebrow{font-size:12.5px;letter-spacing:3px;text-transform:uppercase;color:var(--wbrass);margin-bottom:10px;}
+  .wp-how-title{font-family:'Cormorant Garamond',serif;font-size:clamp(26px,6vw,34px);font-weight:300;font-style:italic;color:var(--wwhite);margin-bottom:40px;line-height:1.2;}
+  .wp-how-steps{display:flex;flex-direction:column;gap:0;margin-bottom:40px;}
+  .wp-how-step{display:flex;align-items:flex-start;gap:20px;padding:24px 0;border-bottom:1px solid rgba(255,255,255,0.08);}
+  .wp-how-step:first-child{border-top:1px solid rgba(255,255,255,0.08);}
+  .wp-how-num{font-family:'Cormorant Garamond',serif;font-size:43.5px;font-weight:300;color:var(--wbrass);line-height:1;flex-shrink:0;width:48px;opacity:0.7;}
+  .wp-how-step-content{flex:1;padding-top:4px;}
+  .wp-how-step-title{font-size:19.5px;font-weight:500;color:var(--wwhite);margin-bottom:6px;line-height:1.3;}
+  .wp-how-step-sub{font-size:17px;color:rgba(255,255,255,0.5);line-height:1.7;font-weight:300;}
+
+  .wp-form{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:4px;padding:20px;display:flex;flex-direction:column;gap:12px;}
+  .wp-form-row{display:flex;gap:12px;flex-wrap:wrap;}
+  .wp-form-row > div{flex:1;min-width:140px;}
+  .wp-fl{display:block;font-size:13.5px;font-weight:500;letter-spacing:0.5px;text-transform:uppercase;color:var(--wbrass-light);margin-bottom:6px;}
+  .wp-fi{width:100%;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.18);border-radius:2px;padding:12px 14px;font-size:18px;color:var(--wwhite);font-family:'DM Sans',sans-serif;outline:none;}
+  .wp-fi::placeholder{color:rgba(255,255,255,0.35);}
+  .wp-checks{display:flex;flex-direction:column;gap:8px;}
+  .wp-exp-list{display:flex;flex-direction:column;gap:8px;}
+  .wp-exp-row{display:flex;flex-direction:column;gap:6px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.15);border-radius:2px;padding:10px 14px;}
+  .wp-exp-name-flat{font-size:15.5px;font-weight:600;color:rgba(255,255,255,0.95);}
+  .wp-exp-select{width:100%;}
+  .wp-exp-min{font-weight:300;color:rgba(255,255,255,0.6);font-size:13.5px;white-space:nowrap;}
+  .wp-exp-hint{font-size:13.5px;color:rgba(255,255,255,0.4);font-style:italic;margin-top:6px;}
+  .wp-exp-other{margin-top:-4px;}
+  .wp-exp-other input{width:100%;}
+  @media(min-width:600px){
+    .wp-exp-row{flex-direction:row;align-items:center;justify-content:space-between;gap:14px;}
+    .wp-exp-select{width:auto;min-width:220px;}
+  }
+  .wp-check{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.15);border-radius:2px;padding:11px 14px;font-size:17px;color:rgba(255,255,255,0.85);cursor:pointer;}
+  .wp-check input{width:18px;height:18px;accent-color:var(--wbrass);flex-shrink:0;}
+  .wp-how-cta-btn{display:block;width:100%;background:var(--wbrass);color:var(--wmahogany);padding:16px 36px;border-radius:2px;font-family:'DM Sans',sans-serif;font-size:14.5px;font-weight:500;letter-spacing:2px;text-transform:uppercase;text-align:center;margin-top:8px;}
+
+  @media(min-width:720px){
+    .wp-hero{padding:72px 48px 64px;}
+    .wp-hero-sun{width:420px;height:420px;right:-60px;top:-60px;}
+    .wp-hero-btn{display:inline-block;text-align:left;}
+    .wp-guides{gap:36px;}
+    .wp-section-label{padding:36px 48px 32px;}
+    .wp-cards-list{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;padding:24px;}
+    .wp-card-body{padding:24px 24px 28px;}
+    .wp-cta-strip{padding:48px;}
+    .wp-cta-strip-title{font-size:39.5px;}
+    .wp-faq{padding:56px 48px;}
+    .wp-faq-title{font-size:35.5px;}
+    .wp-tulum-strip{padding:16px 48px;}
+    .wp-disclaimer{padding:10px 48px;}
+    .wp-banner{padding:11px 32px;}
+    .wp-how{padding:64px 48px 72px;}
+    .wp-how-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-bottom:48px;}
+    .wp-how-step{flex-direction:column;gap:12px;padding:0 32px 0 0;border-bottom:none;border-top:none;border-right:1px solid rgba(255,255,255,0.08);}
+    .wp-how-step:first-child{border-top:none;padding-left:0;}
+    .wp-how-step:last-child{border-right:none;padding-right:0;}
+    .wp-how-step:not(:first-child){padding-left:32px;}
+    .wp-how-num{width:auto;font-size:51.5px;}
+    .wp-how-cta-btn{width:auto;display:inline-block;}
+  }
+  @media(min-width:1024px){
+    .wp-cards-list{grid-template-columns:repeat(3,1fr);}
+    .wp-hero-inner{max-width:720px;}
+  }
+  @media(max-width:719px){
+    .wp-section-label-cta{display:block;}
+    .wp-section-label{cursor:pointer;padding:20px;}
+    .wp-accordion-cards{max-height:0;transition:max-height 0.45s ease;}
+    .wp-accordion-wrap.open .wp-accordion-cards{max-height:9000px;}
+    .wp-accordion-wrap.open .wp-accordion-arrow{transform:rotate(45deg);}
+    .wp-card-photo-wrap{width:55%;max-width:220px;margin:20px auto 0;border-radius:2px;}
+    .wp-card-body{padding-top:14px;}
+    .wp-accordion-wrap.open .wp-section-label-cta{display:none;}
+  }
+.wp-sliding{max-width:720px;margin:24px auto 0;padding:0 20px;text-align:center;font-size:15px;line-height:1.6}
+</style>
+
+<script>
+  document.querySelectorAll('.wp-section-label').forEach((label) => {
+    label.addEventListener('click', () => {
+      if (window.innerWidth >= 720) return;
+      const id = label.getAttribute('data-target');
+      document.querySelectorAll('.wp-accordion-wrap').forEach((wrap) => {
+        if (wrap.id === id) wrap.classList.toggle('open');
+        else wrap.classList.remove('open');
+      });
+    });
+  });
+
+  const retreatForm = document.querySelector('.wp-retreat-form');
+  if (retreatForm) {
+    retreatForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const body = new URLSearchParams(new FormData(retreatForm)).toString();
+      fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body })
+        .then((r) => { if (!r.ok) throw new Error(); retreatForm.querySelector('.wp-retreat-row').hidden = true; retreatForm.querySelector('.wp-retreat-label').hidden = true; retreatForm.querySelector('.wp-retreat-msg').hidden = false; if ((window as any).gtag) (window as any).gtag('event', 'generate_lead', { page: 'wpath-camp-info' }); if ((window as any).fbq) (window as any).fbq('track', 'Lead'); })
+        .catch(() => { retreatForm.submit(); });
+    });
+  }
+</script>
