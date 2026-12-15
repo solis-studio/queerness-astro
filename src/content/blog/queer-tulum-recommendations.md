@@ -28,7 +28,7 @@ faq:
 
 **This free guide is one day of recommendations. The full guidebook is 3-4 days, fully planned out.**
 
-I'm Santi (they/them): queer, nonbinary, Mexican, and a <strong>Tulum local for over 10 years</strong>.
+I'm Santi (they/them): queer, nonbinary, Mexican, and <strong>in Tulum since 2017</strong>.
 
 I lead queer and trans travelers around the town I actually live in. These are <strong>the places I go with my friends</strong>. This is what everyday life here looks like.
 
@@ -58,12 +58,12 @@ I lead queer and trans travelers around the town I actually live in. These are <
     <img class="post-photo" src="/images/santi-cave-cenote-mask.jpg" alt="A cenote in Tulum, Mexico" style="flex:none;width:100%;max-width:300px;height:auto;aspect-ratio:auto;object-fit:initial;min-height:0;margin:0 auto;display:block;">
   </div>
   <div>
-    <div style="background:var(--bone);border-left:6px solid var(--terra);padding:24px;box-sizing:border-box;font-size:16px;line-height:1.6;color:var(--dark);"><p style="margin:0 0 8px;"><strong>☀️ No sunscreen in the cenotes.</strong></p><ul class="post-bullets" style="margin:0;"><li>It contaminates the water, and it bleaches coral in the ocean.</li><li>Sun shirts are a thing now, and they're great. <strong>Bring one and skip the sunscreen.</strong></li><li>If you need sunscreen, apply it <strong>well before you get in</strong>. Pick a natural one with lots of zinc.</li></ul></div>
+    <div style="background:var(--bone);border-left:6px solid var(--terra);padding:24px;box-sizing:border-box;font-size:var(--t);line-height:1.6;color:var(--dark);"><p style="margin:0 0 8px;"><strong>☀️ No sunscreen in the cenotes.</strong></p><ul class="post-bullets" style="margin:0;"><li>It contaminates the water, and it bleaches coral in the ocean.</li><li>Sun shirts are a thing now, and they're great. <strong>Bring one and skip the sunscreen.</strong></li><li>If you need sunscreen, apply it <strong>well before you get in</strong>. Pick a natural one with lots of zinc.</li></ul></div>
   </div>
 </div>
 
 <div class="post-sell-row">
-<img class="post-photo" src="/images/santi-aperol-spritz-zoom.jpg" alt="Santi smiling and holding up an orange spritz at a cafe in Tulum" style="aspect-ratio:5/4;object-position:center center;">
+<img class="post-photo" src="/images/santi-green-juice.jpg" alt="Santi smiling and holding up an orange spritz at a cafe in Tulum" style="aspect-ratio:5/4;object-position:center center;">
 
 <div class="post-sell">
   <p class="post-sell-eye">Ready to see the real Tulum?</p>
@@ -145,7 +145,7 @@ I lead queer and trans travelers around the town I actually live in. These are <
 <a href="/tours/secret-cenote/" style="display:block;background:var(--blue);border:3px solid var(--dark);box-shadow:5px 5px 0 var(--dark);padding:24px;margin:var(--s-md) 0;text-decoration:none;text-align:center;">
   <img class="post-card-cover" src="/images/secret-cenote-entrance.jpg" alt="Stepping down a wooden ladder into a hidden cenote entrance covered in ferns near Tulum" style="display:block;width:calc(100% + 48px);max-width:none;margin:-24px -24px 18px;aspect-ratio:4/3;object-fit:cover;object-position:center 85%;border-bottom:3px solid var(--dark);" loading="lazy">
   <p style="font-size:18px;font-weight:700;color:var(--white);margin-bottom:14px;">Want a local guide to take you to secret spots?</p>
-  <span style="display:inline-block;background:var(--yellow);color:var(--dark);padding:12px 22px;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:0.04em;">See the Secret Cenote Tour →</span>
+  <span style="display:inline-block;background:var(--yellow);color:var(--dark);padding:12px 22px;font-weight:700;font-size:var(--t);text-transform:uppercase;letter-spacing:0.04em;">See the Secret Cenote Tour →</span>
 </a>
 
 ## Practical Advice

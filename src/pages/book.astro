@@ -1,71 +1,68 @@
 ---
 import Layout from '../layouts/Layout.astro';
 ---
-<Layout title="Book a Queer-Led Tulum Tour | Queerness Experiences" description={"Tell me your dates and which tour interests you. A queer Tulum local replies within 24 hours and handles the rest."}>
-
-<section class="contact" id="contact">
-  <p class="sec-eye">Book a tour</p>
-  <h1>When are you<br>arriving?</h1>
-  <p class="contact-lead">Tell me your dates and which tour interests you. I'll reply within 24 hours.</p>
-  <div class="group-callout">
-    <p class="group-callout-eye">Bringing 3 or more people?</p>
-    <h2>Plan a private group trip</h2>
-    <p>Camp spirit, villa comfort: a private villa with a pool, with every day planned around your group by a queer Tulum local.</p>
-    <a href="/bring-your-group/" class="group-callout-btn">Plan a group trip →</a>
+<Layout title="Book a Queer-Led Tulum Tour | Queerness Experiences" description={"Pick your Tulum tours and your dates. Cenotes, food, river floats and more for sapphic, queer and trans travelers."}>
+<div class="rx">
+<section class="rx-top" style="background-image:url(/images/secret-cenote-group.jpg)">
+  <div class="rx-panel">
+    <p class="rx-eye">For sapphic, queer &amp; trans travelers</p>
+    <h1>Book a queer Tulum tour</h1>
   </div>
+</section>
+
+<section class="rx-sec rx-bone" id="contact">
+  <h2>Tap the tours you&rsquo;re interested in</h2>
   <form class="form" name="contact" method="POST" data-netlify="true" action="/thank-you">
     <input type="hidden" name="form-name" value="contact" />
-    <div style="display:flex;gap:12px;">
-      <div style="flex:1;"><label class="fl">First name</label><input class="fi" type="text" name="first-name" placeholder="First name" required></div>
-      <div style="flex:1;"><label class="fl">Last name</label><input class="fi" type="text" name="last-name" placeholder="Last name" required></div>
+    <div class="rx-picks"><label class="rx-pick"><input type="checkbox" name="tour" value="Secret Cenote"><img src="/images/secret-cenote-cave.jpg" alt="Secret Cenote + Botanical Garden tour" loading="lazy"><b>Secret Cenote + Botanical Garden</b></label><label class="rx-pick"><input type="checkbox" name="tour" value="Intro to Cenotes Tour"><img src="/images/tulum-cenote-swing-camp-queerness.jpeg" alt="Intro to Cenotes tour" loading="lazy"><b>Intro to Cenotes</b></label><label class="rx-pick"><input type="checkbox" name="tour" value="Muyil River Float"><img src="/images/hero-grid-mangroves-crop.jpg" alt="Muyil River Float tour" loading="lazy"><b>Muyil River Float</b></label><label class="rx-pick"><input type="checkbox" name="tour" value="Stories Behind the Storefronts"><img src="/images/la-guarida-workshop-group.jpg" alt="Stories Behind the Storefronts tour" loading="lazy"><b>Stories Behind the Storefronts</b></label><label class="rx-pick"><input type="checkbox" name="tour" value="Food Tour"><img src="/images/tour-photo-street-food-churro.jpg" alt="Food Tour tour" loading="lazy"><b>Food Tour</b></label><label class="rx-pick"><input type="checkbox" name="tour" value="Monkey Spotting"><img src="/images/monkey-spotting-lagoon.jpg" alt="Monkey Spotting tour" loading="lazy"><b>Monkey Spotting</b></label><label class="rx-pick text"><input type="checkbox" name="tour" value="Not sure yet"><b>Not sure yet, help me choose</b></label><label class="rx-pick text"><input type="checkbox" name="tour" value="Other"><b>Something else</b></label></div>
+    <h2 style="text-align:center">When are you arriving?</h2>
+    <div><label class="fl">Your dates</label><input class="fi" type="text" name="dates" placeholder="e.g. July 12&ndash;19" required></div>
+    <div><label class="fl">How many people, including you?</label><input class="fi" type="number" name="group-size" min="1" max="30" placeholder="e.g. 2" required></div>
+    <div class="rx-two">
+      <div><label class="fl">First name</label><input class="fi" type="text" name="first-name" required></div>
+      <div><label class="fl">Last name</label><input class="fi" type="text" name="last-name" required></div>
     </div>
     <div><label class="fl">Pronouns</label><input class="fi" type="text" name="pronouns"></div>
     <div><label class="fl">Email</label><input class="fi" type="email" name="email" placeholder="your@email.com" required></div>
-    <div><label class="fl">WhatsApp number, starting with your country code (US and Canada: +1)</label><input class="fi" type="tel" name="whatsapp" placeholder="e.g. +1 555 123 4567" pattern="[+]?[0-9 ()\-]{10,}" title="Your full WhatsApp number with country code, like +1 555 123 4567" required></div>
-    <div><label class="fl">How many people in your group, including you?</label><input class="fi" type="number" name="group-size" min="1" max="30" placeholder="e.g. 2" required></div>
-    <div><label class="fl">Dates you're interested in going on an adventure</label><input class="fi" type="text" name="dates" placeholder="e.g. July 12–19" required></div>
-    <div>
-      <label class="fl">Which tour(s) interest you? Pick as many as you like</label>
-      <div class="tour-checks">
-        <label class="tour-check"><input type="checkbox" name="tour" value="Secret Cenote"> Secret Cenote</label>
-        <label class="tour-check"><input type="checkbox" name="tour" value="Intro to Cenotes Tour"> Intro to Cenotes Tour</label>
-        <label class="tour-check"><input type="checkbox" name="tour" value="Muyil River Float"> Muyil River Float</label>
-        <label class="tour-check"><input type="checkbox" name="tour" value="Stories Behind the Storefronts"> Stories Behind the Storefronts</label>
-        <label class="tour-check"><input type="checkbox" name="tour" value="Food Tour"> Food Tour</label>
-        <label class="tour-check"><input type="checkbox" name="tour" value="Monkey Spotting"> Monkey Spotting</label>
-        <label class="tour-check"><input type="checkbox" name="tour" value="Not sure yet"> Not sure yet, help me choose</label>
-        <label class="tour-check"><input type="checkbox" name="tour" value="Other"> Other</label>
-      </div>
-    </div>
-    <div><label class="fl">Tell me more about you and what you're looking for</label><textarea class="fi" name="message" rows="3" placeholder="A little about your trip, your group, or what you're hoping for" style="resize:vertical;font-family:var(--fb);" required></textarea></div>
-    <button type="submit" class="fsub">Submit</button>
+    <div><label class="fl">WhatsApp, with country code (US and Canada: +1)</label><input class="fi" type="tel" name="whatsapp" placeholder="+1 555 123 4567" pattern="[+]?[0-9 ()\-]{10,}" title="Your full WhatsApp number with country code, like +1 555 123 4567" required></div>
+    <div><label class="fl">Anything you want to tell me? (optional)</label><textarea class="fi" name="message" rows="3" style="resize:vertical;font-family:var(--fb);"></textarea></div>
+    <button type="submit" class="rx-btn">Send my dates &rarr;</button>
   </form>
+  <p style="margin-top:16px">I&rsquo;ll reply within 24 to 72 hours (73 if I&rsquo;m out exploring).</p>
 </section>
 
-<section class="contact activity" id="activity">
-  <p class="sec-eye">Not a tour</p>
-  <h2>Join me for<br>an activity</h2>
-  <p class="contact-lead">Most weeks I'm out dancing, drawing, or at the theatre in Spanish, and you're welcome to come along. Leave your email and when you'll be in Tulum, and I'll send you what's coming up.</p>
+<section class="rx-top" style="background-image:url(/images/tulum-lagoon-birdwatching-binoculars.jpeg)">
+  <div class="rx-panel">
+    <p class="rx-eye">February birding trip &middot; Early bird rate</p>
+    <h2 style="margin:0;font-size:28px">3 birding outings in the jungles of Tulum</h2>
+    <a class="rx-btn" style="color:#fff" href="/birding/">See the birding trip &rarr;</a>
+  </div>
+</section>
+
+<section class="rx-sec rx-blue" id="activity">
+  <h2>Join me for an activity</h2>
+  <div class="rx-snaps">
+    <figure><img src="/images/dance-class-pose.jpg" alt="A dance class in Tulum" loading="lazy"><figcaption>Dance class</figcaption></figure>
+    <figure><img src="/images/tulum-live-drawing-session-comfort-zone.jpeg" alt="A life drawing session in Tulum" loading="lazy"><figcaption>Life drawing</figcaption></figure>
+  </div>
+  <p>Most weeks I&rsquo;m out dancing, drawing, or at the theater in Spanish, and you&rsquo;re welcome to come along.</p>
   <form class="form" name="join-activity" method="POST" data-netlify="true" action="/thank-you-activity">
     <input type="hidden" name="form-name" value="join-activity" />
-    <div><label class="fl">First name</label><input class="fi" type="text" name="first-name" placeholder="First name" required></div>
+    <p class="rx-ask">What do you want to join? Tap all that sound fun.</p>
+    <div class="rx-picks rx-acts"><label class="rx-pick text"><input type="checkbox" name="activity" value="Dance class"><b>Dance class</b></label><label class="rx-pick text"><input type="checkbox" name="activity" value="Life drawing"><b>Life drawing</b></label><label class="rx-pick text"><input type="checkbox" name="activity" value="Theater in Spanish"><b>Theater in Spanish</b></label><label class="rx-pick text"><input type="checkbox" name="activity" value="Surprise me"><b>Surprise me</b></label></div>
+    <div><label class="fl">First name</label><input class="fi" type="text" name="first-name" required></div>
     <div><label class="fl">Email</label><input class="fi" type="email" name="email" placeholder="your@email.com" required></div>
-    <div><label class="fl">When will you be in Tulum?</label><input class="fi" type="text" name="dates" placeholder="e.g. July 12–19" required></div>
-    <button type="submit" class="fsub">Send</button>
+    <div><label class="fl">When will you be in Tulum?</label><input class="fi" type="text" name="dates" placeholder="e.g. July 12&ndash;19" required></div>
+    <button type="submit" class="rx-btn">Join me &rarr;</button>
   </form>
 </section>
-
+</div>
+<script is:inline>
+  // ask for at least one activity, so there is something to invite them to
+  (() => {
+    const boxes = [...document.querySelectorAll('form[name="join-activity"] input[name="activity"]')];
+    const need = () => boxes[0].setCustomValidity(boxes.some((b) => b.checked) ? '' : 'Tap at least one thing you want to join.');
+    boxes.forEach((b) => b.addEventListener('change', need)); need();
+  })();
+</script>
 </Layout>
-
-<style>
-  .tour-checks{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
-  @media(max-width:479px){.tour-checks{grid-template-columns:1fr;}}
-  .tour-check{display:flex;align-items:center;gap:10px;background:var(--white);border:2px solid var(--dark);padding:11px 14px;font-family:var(--fb);font-size:14.5px;color:var(--dark);cursor:pointer;}
-  .tour-check input{width:18px;height:18px;accent-color:var(--magenta);flex-shrink:0;cursor:pointer;}
-  .group-callout{background:var(--yellow);border:3px solid var(--dark);box-shadow:5px 5px 0 var(--magenta);padding:20px;margin:0 0 var(--s-md);}
-  .group-callout-eye{font-family:var(--fb);font-size:12.5px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--dark);margin:0 0 6px;}
-  .group-callout h2{font-family:var(--ff);font-size:26px;line-height:1.1;text-transform:uppercase;color:var(--dark) !important;margin:0 0 8px;}
-  .contact.activity{border-top:4px solid var(--dark);}
-  .group-callout p{font-size:16px;line-height:1.55;color:var(--dark);margin:0 0 14px;}
-  .group-callout-btn{display:inline-block;background:var(--dark);color:var(--white);padding:13px 18px;font-family:var(--fb);font-size:14px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;border:3px solid var(--dark);}
-</style>

@@ -1,0 +1,397 @@
+.hide,.go.hide{display:none!important}
+html{scroll-behavior:smooth}
+/* top: the live page's magenta, shapes and four tilted pictures */
+.qh{position:relative;overflow:hidden;background:var(--magenta);color:#fff;padding:26px 20px 34px}
+.qh::before{content:"";position:absolute;top:0;right:0;width:42%;height:34%;background:var(--yellow);clip-path:polygon(28% 0,100% 0,100% 100%,0 100%)}
+.qh::after{content:"";position:absolute;bottom:0;left:0;width:60%;height:24%;background:var(--terra);clip-path:polygon(0 0,100% 100%,0 100%)}
+.qh-in{position:relative;z-index:2;display:flex;flex-direction:column;gap:22px}
+.qh-words{text-align:center}
+.qh .qh-own{display:inline-block;font:700 var(--t)/1.45 var(--fb);color:var(--dark);background:#fff;border:2px solid var(--dark);border-radius:12px;padding:8px 14px;margin:0 0 16px;transform:rotate(-1.5deg);text-wrap:balance;box-shadow:4px 4px 0 var(--dark)}
+.qh h1{font-family:var(--ff);font-size:30px!important;line-height:1.14!important;margin:0 0 14px!important;color:#fff!important;text-transform:uppercase;text-wrap:balance;text-shadow:3px 3px 0 rgba(26,26,24,.55)}
+.qh-proof{display:block;color:#fff;font:700 var(--t)/1.4 var(--fb)} .qh-proof span{color:var(--yellow);letter-spacing:2px}
+.qg{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:94%;max-width:520px;margin:0 auto}
+.qg img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;border:4px solid #fff;box-shadow:0 8px 18px rgba(0,0,0,.28)}
+.qg img:nth-child(1){transform:rotate(-2.5deg)} .qg img:nth-child(2){transform:rotate(2deg);margin-top:14px}
+.qg img:nth-child(3){transform:rotate(1.5deg);margin-top:-8px} .qg img:nth-child(4){transform:rotate(-2deg);margin-top:4px}
+/* see-through buttons */
+.go{display:flex!important;align-items:center;justify-content:center;width:100%;max-width:380px;min-height:58px;margin:18px auto 0;padding:8px 22px;box-sizing:border-box;border:3px solid var(--blue)!important;border-radius:999px!important;background:transparent!important;color:var(--blue)!important;font:700 18px/1.25 var(--fb)!important;text-align:center;text-decoration:none!important;text-transform:none!important;box-shadow:none!important;cursor:pointer;transition:.15s}
+.go:hover,.go:active{background:var(--blue)!important;color:#fff!important;transform:translateY(-3px) rotate(-1deg)}
+.go.light{border-color:#fff!important;color:#fff!important}
+.go.light:hover,.go.light:active{background:#fff!important;color:#8f2246!important}
+/* sections */
+.who,.tu,.ab,.gr,.ex{padding:42px 22px;text-align:center}
+.who{background:var(--bone)} .tu{background:var(--yellow)} .ab{background:var(--blue);color:#fff;position:relative;overflow:hidden} .gr{background:var(--magenta);color:#fff} .ex{background:var(--blue)}
+.ab::before{content:"";position:absolute;top:0;right:0;width:46%;height:150px;background:var(--terra);clip-path:polygon(30% 0,100% 0,100% 100%,0 0)}
+.ab>*{position:relative}
+.who .who-lead{font:700 20px/1.45 var(--fb);color:var(--blue);max-width:560px;margin:0 auto 24px;text-wrap:balance}
+.ab>p,.gr>p{font:400 18px/1.5 var(--fb);max-width:520px;margin:0 auto 10px;color:#fff!important}
+.tu .who-h{font-family:var(--ff);font-size:23px;line-height:1.25;text-transform:uppercase;color:var(--dark);margin:0 auto 18px;max-width:700px;text-wrap:balance}
+/* colorful tilted tiles */
+.wants{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:540px;margin:0 auto}
+.want{display:flex;align-items:center;justify-content:center;min-height:104px;padding:14px 10px;border:3px solid var(--dark);border-radius:14px;box-shadow:5px 5px 0 var(--dark);font:700 var(--t)/1.35 var(--fb);text-align:center;background:var(--yellow);color:var(--dark);transform:rotate(-1.6deg)}
+.want:nth-child(2){background:var(--magenta);color:#fff;transform:rotate(1.4deg)}
+.want:nth-child(3){background:var(--blue);color:#fff;transform:rotate(1.2deg)}
+.want:nth-child(4){background:var(--terra);color:#fff;transform:rotate(-1.2deg)}
+.want span{color:inherit!important;font:inherit!important}
+.want.in span,.wants.in .want span{font:700 var(--t)/1.35 var(--fb)!important}
+.wants.food{margin:6px auto 4px;gap:14px} .wants.food .want{min-height:78px} .wants.food .want:nth-child(5){grid-column:1/-1;min-height:64px;background:#fff;color:var(--dark)}
+/* rows that open */
+.ac{max-width:540px;margin:14px auto 0!important;background:var(--white)!important;border:3px solid var(--dark)!important;border-radius:14px;box-shadow:5px 5px 0 var(--dark);text-align:center;overflow:hidden}
+.ab .ac,.ex .ac,.gr .ac{box-shadow:5px 5px 0 var(--yellow)}
+.ac>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;min-height:64px;padding:8px 18px;font:700 19px/1.3 var(--fb);color:var(--blue)!important;text-transform:none;transition:.15s}
+.ac>summary::-webkit-details-marker{display:none}
+.ac>summary::after{content:"+";font-size:26px;line-height:1;color:var(--magenta)} .ac[open]>summary::after{content:"\2212"}
+.ac>summary:hover{background:var(--blue);color:#fff!important} .ac>summary:hover::after{color:#fff}
+.ac-in{padding:6px 18px 22px}
+.ac-in p,.ac-in strong{font:400 18px/1.55 var(--fb)!important;color:var(--blue)!important;margin:0 0 10px!important;text-transform:none!important}
+.ac-in p.strong{font-weight:700!important;margin-top:18px!important}
+.ac-in p.big{font:400 21px/1.35 var(--ff)!important;color:var(--dark)!important;text-wrap:balance}
+.ac-in p.pill{display:inline-block;background:var(--yellow);border:2px solid var(--dark);border-radius:999px;padding:4px 16px;font-weight:700!important;color:var(--dark)!important;transform:rotate(-2deg)}
+.ac-in p.band{background:var(--yellow);border:3px solid var(--dark);border-radius:12px;padding:14px;margin-top:16px!important;font-weight:700!important;color:var(--dark)!important;transform:rotate(1deg)}
+.tu .ac>summary{font-size:22px;min-height:80px}
+.flat{display:flex;align-items:center;justify-content:center;max-width:540px;min-height:64px;margin:14px auto 0!important;padding:8px 18px;box-sizing:border-box;background:var(--yellow);border:3px solid var(--dark);border-radius:14px;box-shadow:5px 5px 0 var(--dark);font:700 19px/1.3 var(--fb)!important;color:var(--dark)!important}
+.more-row{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:540px;min-height:64px;margin:18px auto 0;border:3px solid #fff;border-radius:14px;background:transparent;color:#fff;font:700 19px/1.3 var(--fb);cursor:pointer;transition:.15s}
+.more-row::after{content:"+";font-size:26px;line-height:1}
+.more-row:hover,.more-row:active{background:#fff;color:var(--blue);transform:translateY(-2px)}
+/* Santi and February */
+.ab h2,.gr h2{font-family:var(--ff);font-size:28px!important;line-height:1.15;text-transform:uppercase;color:#fff!important;margin:8px 0 10px!important;text-wrap:balance}
+.eyebrow{font:700 var(--t)/1.4 var(--fb)!important;margin:0 auto 12px!important}
+.ab .facts-label{margin:22px auto 0!important}
+.ab-photo{width:190px;height:190px;border-radius:50%;object-fit:cover;object-position:50% 40%;display:block;margin:0 auto 14px;border:5px solid #fff;box-shadow:8px 8px 0 var(--yellow);transform:rotate(-3deg)}
+.gr-photo{width:100%;max-width:520px;aspect-ratio:4/3;object-fit:cover;display:block;margin:0 auto 22px;border:6px solid #fff;box-shadow:8px 8px 0 var(--dark);transform:rotate(-1.5deg)}
+.ex .ac-in h2{font-family:var(--ff);font-size:22px!important;text-transform:uppercase;color:var(--blue)!important;margin:6px 0 10px!important}
+.ex .ac-in .go{border-color:var(--blue)!important;color:var(--blue)!important} .ex .ac-in .go:hover{background:var(--blue)!important;color:#fff!important}
+/* tours: every one on screen */
+.tours h2,.reviews h2,.faq h2,.contact h2{font-size:28px!important;line-height:1.15!important;text-wrap:balance}
+.tour-folds{margin:0 auto 26px}
+.tours .flagship-row{display:grid!important;grid-template-columns:1fr 1fr;grid-auto-flow:row dense;gap:16px 14px!important;overflow:visible!important;padding:4px 0 10px!important;align-items:stretch}
+.tours .flagship{width:auto!important;min-width:0;margin:0!important;flex:none!important;display:flex!important;flex-direction:column}
+.tours .flagship:has(details[open]){grid-column:1/-1}
+.tours .flag-photo{width:100%!important;height:auto!important;aspect-ratio:4/3!important;object-fit:cover}
+.tours .flagship:has(details[open]) .flag-photo{aspect-ratio:4/3!important}
+.tours .flag-body{display:flex!important;flex-direction:column;flex:1;text-align:center!important;padding:10px 8px 12px!important}
+.tours .flag-name{text-align:center;font-size:var(--t)!important;line-height:1.25!important;margin-bottom:4px!important;text-wrap:balance}
+.tours .price{margin:0;font:700 var(--t)/1.45 var(--fb);color:var(--blue)} .tours .price span{display:block} .tours .price span:first-child{display:none}
+.tours .price b{font-weight:700}
+.tours .flag-body .ac{box-shadow:none;border-width:2px!important;margin-top:8px!important}
+.tours .flag-body .ac>summary{font-size:var(--t);min-height:46px;padding:4px 6px;gap:6px} .tours .flag-body .ac>summary::after{font-size:20px}
+.tours .flag-body .ac-in{padding:6px 12px 16px}
+.tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.tags li{list-style:none;margin:0;padding:8px 14px;border:2px solid var(--dark);border-radius:999px;font:700 var(--t)/1.3 var(--fb);color:var(--dark);background:var(--yellow);transform:rotate(-1deg)}
+.tags li:nth-child(even){background:#fff;transform:rotate(1.2deg)}
+.tags li::before,.tags li::after{content:none!important}
+/* reviews */
+.reviews .joke{font:400 23px/1.35 var(--ff)!important;color:var(--dark)!important;text-transform:uppercase;text-align:center;background:var(--yellow);border:3px solid var(--dark);box-shadow:8px 8px 0 var(--magenta);border-radius:14px;padding:22px 18px;max-width:560px;margin:18px auto 30px!important;transform:rotate(-2deg);opacity:1!important;text-wrap:balance}
+.reviews .joke mark{background:#fff;color:var(--dark);padding:0 .2em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.reviews .rstep-label,.reviews input.rstep{display:none!important}
+.reviews .rfull .rnext{display:block!important;max-height:none!important;opacity:1!important}
+.reviews .rev-open{display:flex!important;align-items:center;justify-content:center;min-height:52px;border:2px solid #8f2246;border-radius:999px;color:#8f2246!important;font:700 var(--t)/1.2 var(--fb)!important;text-transform:none!important;letter-spacing:0!important;cursor:pointer;margin:14px 0 6px!important}
+.reviews .rev-toggle:checked~.rev-open{display:none!important}
+.reviews .rev-close{font-size:var(--t)!important}
+.faq .go{margin-top:18px}
+@media(min-width:860px){
+ .qh{padding:60px 40px} .qh-in{flex-direction:row;align-items:center;gap:56px;max-width:1140px;margin:0 auto}
+ .qh-words{flex:1;text-align:left} .qh h1{font-size:46px!important} .qg{flex:0 0 46%;margin:0}
+ .wants{grid-template-columns:repeat(4,1fr);max-width:1040px} .wants.in{grid-template-columns:1fr 1fr;max-width:520px} .wants.food{grid-template-columns:1fr 1fr;max-width:540px} .who .who-lead{max-width:760px}
+ .tours .flagship-row{grid-template-columns:repeat(4,1fr);max-width:1140px;margin:0 auto}
+ .tours .flagship-row:has(>.flagship:nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,270px));justify-content:center}
+ .tours .flag-name{font-size:var(--t)!important} .tours .flag-body .ac>summary{font-size:var(--t)}
+}
+.tours .hook{margin:0 0 8px;font:700 var(--t)/1.35 var(--fb);color:var(--dark);background:var(--yellow);border-radius:8px;padding:6px;text-wrap:balance}
+.tours .flag-body .ac{margin-top:auto!important;width:100%} .tours .price{margin-bottom:10px}
+.panel{max-width:560px;margin:26px auto 0;padding:24px 18px;border:3px solid var(--dark);border-radius:16px;box-shadow:8px 8px 0 var(--dark);text-align:center}
+.panel.v{background:var(--yellow);transform:rotate(-1deg)} .panel.b{background:var(--blue);transform:rotate(.8deg)}
+.tours .panel h3{font:400 22px/1.25 var(--ff)!important;text-transform:uppercase;margin:0 0 10px!important;color:var(--dark)!important;text-wrap:balance}
+.panel p.big{font:700 19px/1.4 var(--fb)!important;margin:0 auto 10px!important;color:var(--dark)!important;text-wrap:balance}
+.panel p.sm{font:400 var(--t)/1.5 var(--fb)!important;margin:0 auto 14px!important;color:var(--dark)!important}
+.tours .panel.b h3,.panel.b p.big,.panel.b p.sm{color:#fff!important} .panel.b p.sm{margin-bottom:0!important}
+.panel .tags li{background:#fff}
+.reviews .hl{font:400 22px/1.35 var(--ff);color:var(--dark);margin:8px 0 6px;text-align:left}
+.reviews .rname a{font-size:var(--t)}
+.ac-in ul.tags{margin:6px 0 14px}
+.ab p.flat{color:var(--dark)!important;margin:14px auto 0!important}
+.panel .tags{gap:8px} .panel .tags li{font-size:var(--t);padding:6px 11px}
+footer,footer a,footer p,footer span,footer small{color:#fff!important;opacity:1!important}
+.panel ul.tags{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+.panel .tags li{display:flex;align-items:center;justify-content:center;border-radius:12px}
+.panel .tags li:last-child{grid-column:1/-1}
+.reviews .sec-eye{color:#fff!important}
+/* two bigger pictures */
+.qg{display:flex;flex-direction:column;gap:0;width:100%;max-width:520px;margin:0 auto}
+.qg img{width:88%!important;aspect-ratio:4/3;margin:0!important}
+.qg img:nth-child(1){align-self:flex-start;object-position:50% 25%;transform:rotate(-2.5deg)}
+.qg img:nth-child(2){align-self:flex-end;transform:rotate(2deg);margin-top:-10px!important}
+/* bigger tour cards */
+.tours{padding-left:12px!important;padding-right:12px!important}
+.tours .flagship-row{gap:16px 10px!important}
+.tours .flag-photo{padding:0!important;margin:0!important;border:0!important;border-bottom:3px solid var(--dark)!important;background:none!important;aspect-ratio:1/1!important}
+.tours .flag-body{padding:11px 7px 10px!important}
+.tours .flag-name{font-size:var(--t)!important}
+.tours .hook{font-size:var(--t);margin:0 0 6px}
+.tours .price{font-size:var(--t);margin-top:4px}
+.tours .flag-body .ac>summary{font-size:var(--t);min-height:50px}
+.tags li{font-size:var(--t)}
+/* photo row */
+.life-h{font-family:var(--ff);font-size:24px!important;line-height:1.2!important;text-transform:uppercase;color:var(--dark);text-align:center;margin:0 auto 18px!important;padding:0 16px;max-width:600px;text-wrap:balance}
+.reviews .joke small{display:block;margin-top:12px;font:700 var(--t)/1.4 var(--fb);text-transform:none}
+/* closing */
+.go.close{min-height:48px;max-width:200px;font-size:var(--t)!important;margin-top:16px}
+.reviews .rev-close{display:flex!important;align-items:center;justify-content:center;min-height:52px;border:2px solid #8f2246;border-radius:999px;color:#8f2246!important;font:700 var(--t)/1.2 var(--fb)!important;text-transform:none!important;letter-spacing:0!important;cursor:pointer;margin-top:12px!important}
+@media(min-width:860px){
+ .qg{flex-direction:row;align-items:flex-start;flex:0 0 50%;max-width:none;margin:0}
+ .qg img{width:52%!important;aspect-ratio:3/4}
+ .qg img:nth-child(2){align-self:flex-start;margin:44px 0 0 -4%!important}
+ .tours{padding-left:40px!important;padding-right:40px!important}
+}
+/* Mexican-owned between the two pictures */
+.qg .qh-own{align-self:center;position:relative;z-index:3;margin:-12px 0!important;max-width:94%;text-align:center;transform:rotate(-1.5deg)}
+.qg img:first-child{align-self:flex-start;transform:rotate(-2.5deg)}
+.qg img:last-of-type{align-self:flex-end;transform:rotate(2deg);margin:0!important}
+/* February */
+.gr .gr-photo.whole{aspect-ratio:auto;height:auto!important;object-fit:contain}
+.gr .gr-facts{font:400 21px/1.35 var(--ff)!important;text-transform:uppercase;margin:0 auto 14px!important}
+.gr .tags li{background:#fff;color:var(--dark)}
+.gr .tags{margin:0 0 4px}
+.ac-in .gr-photo.whole{margin:8px auto 16px;box-shadow:none;transform:none;border-width:3px;width:100%}
+@media(min-width:860px){
+ .qg{position:relative}
+ .qg .qh-own{position:absolute;left:50%;bottom:-22px;margin:0!important;transform:translateX(-50%) rotate(-1.5deg);white-space:normal;width:max-content;max-width:90%}
+ .qg img:last-of-type{align-self:flex-start;margin:44px 0 0 -4%!important}
+ .gr .gr-photo.whole{max-width:440px}
+}
+.qh .qh-words .qh-own{font-size:var(--t)}
+@media(max-width:859px){.qg img:last-of-type{margin:-12px 0 0!important}}
+/* matching cards */
+.tours .flag-name{display:flex;align-items:center;justify-content:center;margin-bottom:8px!important}
+.tours .hooks{display:flex;flex-direction:column;margin-bottom:8px}
+.tours .hook{flex:1;display:flex;align-items:center;justify-content:center;margin:0!important}
+.tours .price{display:flex;flex-direction:column;justify-content:center;margin:0 0 10px!important}
+/* vetted, first */
+.tours .panel.v{margin:26px auto 30px}
+.panel .stamp{width:66px;height:66px;margin:0 auto 12px;border-radius:50%;background:#fff;border:3px solid var(--dark);box-shadow:4px 4px 0 var(--dark);display:flex;align-items:center;justify-content:center;font:700 34px/1 var(--fb);color:var(--magenta);transform:rotate(-8deg)}
+.pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0 4px}
+.pills span{font:700 var(--t)/1.3 var(--fb);color:#fff;background:var(--blue);border:2px solid var(--dark);border-radius:999px;padding:7px 14px;transform:rotate(-1.5deg)}
+.pills span:nth-child(2){background:var(--terra);transform:rotate(1.5deg)}
+.panel .ac ul.tags{margin:4px 0 8px}
+.panel .ac-in ul.tags li{border:2px solid var(--dark)}
+/* free guide */
+.gd{background:var(--bone);text-align:center;padding:44px 22px}
+.gd .gr-photo.whole{max-width:460px}
+.gd h2{font-family:var(--ff);font-size:28px!important;line-height:1.15;text-transform:uppercase;color:var(--blue)!important;margin:0 auto 14px!important;max-width:560px;text-wrap:balance}
+.gd p{font:400 18px/1.55 var(--fb);color:var(--blue);max-width:520px;margin:0 auto 10px!important}
+.gd p.gd-here{font-weight:700;font-size:21px;color:var(--dark)}
+/* words kept for search */
+.sum-h{display:inline!important;font:inherit!important;color:inherit!important;text-transform:none!important;letter-spacing:0!important;margin:0!important}
+.gd h2 small{display:block;font:700 var(--t)/1.4 var(--fb);letter-spacing:.08em;color:var(--magenta);margin-bottom:6px}
+.tours>.ac,.tours .ac:has(h3){max-width:620px}
+.tours .ac h3{font-family:var(--ff);font-size:18px;text-transform:uppercase;color:var(--blue);margin:18px 0 6px}
+.tours .ac h3+p{margin:0 0 6px}
+/* no word breaks mid-title; food and culture cards are big */
+.tours .flag-name{overflow-wrap:normal!important;word-break:keep-all!important;hyphens:none!important}
+.tours .flagship-row.eats{grid-template-columns:minmax(0,1fr)!important}
+.tours .flagship-row.eats .flag-photo{aspect-ratio:4/3!important;height:auto!important}
+.tours .flagship-row.eats .flag-name{font-size:22px!important}
+.tours .flagship-row.eats .hook{font-size:19px!important;padding:12px 14px}
+@media(min-width:860px){.tours .flagship-row.eats{grid-template-columns:repeat(2,minmax(0,460px))!important;justify-content:center}}
+.tours .panel.v{margin-top:0}
+/* calm bio: lines, not boxes */
+.ab .fact{margin:0 auto 12px!important;max-width:420px}
+.ab .fact b{display:block;font:700 18px/1.35 var(--fb);color:var(--yellow)}
+.ab .fact span{display:block;font:400 var(--t)/1.5 var(--fb)}
+.ab .fact b:empty{display:none}
+.ab .tagline{font-size:var(--t);opacity:.85}
+/* words that are not buttons never look like buttons */
+ul.tags,.panel .ac-in ul.tags,.gr ul.tags{display:block!important;list-style:none;padding:0!important;margin:8px auto 10px!important;max-width:440px}
+ul.tags li,.panel .ac-in ul.tags li,.gr ul.tags li{display:block!important;background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;margin:0 0 9px!important;transform:none!important;color:inherit!important;font:400 var(--t)/1.45 var(--fb)}
+/* February, louder */
+.gr h2 em{display:block;font-style:normal;font-size:clamp(48px,14vw,84px);line-height:1;color:var(--yellow);text-shadow:4px 4px 0 var(--dark)}
+.gr .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:440px;margin:16px auto 12px}
+.gr .nums p{margin:0!important;color:#fff}
+.gr .nums b{display:block;font:400 clamp(40px,12vw,60px)/1.05 var(--ff)}
+.gr .nums span{display:block;font:700 var(--t)/1.3 var(--fb)}
+.gr .nums p+p{border-left:3px solid var(--yellow)}
+/* tours as photo rows: the whole list fits, names have room */
+.tours .flagship-row.rows,.tours .flagship-row.rows.eats{grid-template-columns:minmax(0,1fr)!important;gap:12px!important;max-width:640px;margin:0 auto}
+.tours .flagship-row.rows .flagship{display:grid!important;grid-template-columns:40% minmax(0,1fr);grid-column:auto!important}
+.tours .flagship-row.rows .flag-photo,.tours .flagship-row.rows .flagship:has(details[open]) .flag-photo{width:100%!important;height:100%!important;aspect-ratio:auto!important;min-height:176px;object-fit:cover;border:0!important;border-right:3px solid var(--dark)!important}
+.tours .flagship-row.rows .flag-body{display:flex;flex-direction:column;justify-content:center;padding:10px!important;min-width:0}
+.tours .flagship-row.rows .flag-name,.tours .flagship-row.rows.eats .flag-name{font-size:var(--t)!important;min-height:0!important;margin:0 0 6px!important}
+.tours .flagship-row.rows .hooks{min-height:0!important;margin:0 0 4px}
+.tours .flagship-row.rows .hook,.tours .flagship-row.rows.eats .hook{font-size:var(--t)!important;padding:0!important;background:none!important;color:var(--magenta)!important}
+.tours .flagship-row.rows .price{min-height:0!important;margin:0 0 8px!important;font-size:var(--t)}
+.tours .flagship-row.rows .flag-body .ac>summary{font-size:var(--t);padding:8px}
+.tours .flagship-row.rows .flagship:has(details[open]){grid-template-columns:minmax(0,1fr)}
+.tours .flagship-row.rows .flagship:has(details[open]) .flag-photo{height:220px!important;border-right:0!important}
+.fr .reply,.ex .reply{font-size:var(--t);opacity:.85;margin-top:10px}
+/* bounce in */
+.pop{opacity:0;translate:0 14px}
+.pop.popped{opacity:1;translate:0 0;scale:1;transition:opacity .2s ease var(--d),translate .2s ease-out var(--d)!important}
+/* bio photo closer on Santi */
+.ab-face{width:190px;height:190px;border-radius:50%;overflow:hidden;position:relative;margin:0 auto 14px;border:5px solid #fff;box-shadow:8px 8px 0 var(--yellow);transform:rotate(-3deg);box-sizing:border-box}
+.ab-face .ab-photo{position:absolute;width:214%!important;max-width:none!important;height:auto!important;left:-47%;top:-96%;margin:0;border:0;border-radius:0;box-shadow:none;transform:none}
+.tours .ac .own{font:700 var(--t)/1.45 var(--fb);color:var(--blue)}
+/* February, organized */
+.trip{max-width:440px;margin:16px auto 12px;background:#fff;border:3px solid var(--dark);border-radius:18px;box-shadow:8px 8px 0 var(--dark);overflow:hidden;text-align:left}
+.trip p{display:grid;grid-template-columns:104px 1fr;align-items:center;margin:0!important;border-bottom:2px solid var(--dark)}
+.trip b{font:400 36px/1 var(--ff);color:var(--magenta);text-align:center;padding:16px 0}
+.trip span{font:700 18px/1.3 var(--fb);color:var(--blue);padding:10px 14px 10px 0}
+.trip p.guides{display:block;border:0;background:var(--yellow);color:var(--dark);text-align:center;font:700 19px/1.3 var(--fb);padding:16px 12px}
+.gr p.stay{font:400 var(--t)/1.4 var(--fb);margin:0 auto 14px!important}
+.faq .faq-more{display:flex!important;justify-content:center;width:auto!important;max-width:300px;margin:22px auto 0!important;padding:13px 30px}
+@media(min-width:860px){.tours .flagship-row.rows,.tours .flagship-row.rows.eats{grid-template-columns:repeat(2,minmax(0,1fr))!important;max-width:1140px;gap:18px!important}.tours .flagship-row.rows .flag-photo{min-height:220px}.tours .flagship-row.rows .flag-name,.tours .flagship-row.rows.eats .flag-name{font-size:19px!important}.tours .flagship-row.rows .hook,.tours .flagship-row.rows.eats .hook{font-size:var(--t)!important}.tours .flagship-row.rows .price{font-size:var(--t)}}
+/* free guide postcard */
+.gd{background:var(--terra)!important;padding:44px 16px!important}
+.gd .postcard{max-width:460px;margin:0 auto;background:#fff;border:3px solid var(--dark);border-radius:20px;box-shadow:10px 10px 0 var(--dark);padding:14px 16px 22px;transform:rotate(-1deg)}
+.gd .pic{position:relative;margin-bottom:18px}
+.gd .gd-photo{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;border:3px solid var(--dark);display:block}
+.gd .free{position:absolute;right:-18px;top:-22px;width:92px;height:92px;border-radius:50%;background:var(--yellow);border:3px solid var(--dark);display:flex;align-items:center;justify-content:center;font:400 24px/1 var(--ff);text-transform:uppercase;color:var(--dark);transform:rotate(12deg)}
+.gd h2 .l1,.gd h2 .l2{display:block;font-size:clamp(30px,8.4vw,42px);line-height:1.05}
+.gd h2 .l1{color:var(--blue)}.gd h2 .l2{color:var(--magenta)}
+/* friend and travel agent, like the tour cards */
+.ex{display:grid;gap:16px;padding:40px 14px!important;background:var(--blue)}
+.ex .mini{display:grid;grid-template-columns:36% minmax(0,1fr);background:var(--bone);border:3px solid var(--dark);box-shadow:6px 6px 0 var(--yellow);max-width:640px;margin:0 auto;width:100%}
+.ex .mini>img{width:100%;height:100%;min-height:210px;object-fit:cover;border-right:3px solid var(--dark)}
+.ex .mini-in{padding:14px 12px;text-align:center;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.ex .mini h2{font:400 var(--t)/1.2 var(--ff)!important;text-transform:uppercase;color:var(--dark)!important;margin:0 0 8px!important;text-wrap:balance}
+.ex .mini .mini-line{font:700 var(--t)/1.4 var(--fb);color:var(--magenta);margin:0 0 6px}
+.ex .mini .mini-more{font:400 var(--t)/1.45 var(--fb);color:var(--blue);margin:0 0 6px}
+.ex .mini .go{margin:8px 0 0!important;font-size:var(--t);padding:11px 8px;width:100%;box-sizing:border-box}
+@media(min-width:860px){.ex{grid-template-columns:repeat(2,minmax(0,540px));justify-content:center}}
+/* Hi, I'm Santi: photos instead of paragraphs */
+.ab .hi{max-width:420px;margin-left:auto;margin-right:auto}
+.ab h2{font-size:clamp(34px,10vw,56px)!important;line-height:1.05!important}
+.ab .snaps{display:grid;grid-template-columns:1fr 1fr;gap:18px 14px;max-width:460px;margin:26px auto 22px}
+.ab .snap{margin:0;background:#fff;border:3px solid var(--dark);box-shadow:6px 6px 0 var(--dark);padding:8px 8px 10px;rotate:-2deg}
+.ab .snap.wide{grid-column:1/-1;rotate:1.5deg}
+.ab .snap.b{rotate:2.5deg;translate:0 14px}
+.ab .snap img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+.ab .snap.wide img{aspect-ratio:4/3}
+.ab .snap figcaption{padding-top:9px;text-align:center;color:var(--dark);font-family:var(--fb);line-height:1.3}
+.ab .snap figcaption b{display:block;font-size:var(--t)}
+.ab .snap figcaption span{display:block;font-size:var(--t);color:var(--magenta);font-weight:700}
+@media(min-width:860px){.ab .snaps{grid-template-columns:1.6fr 1fr 1fr;max-width:1000px;align-items:start}.ab .snap.wide{grid-column:auto}}
+/* pictures behind the Tulum and reviews parts */
+.tu{position:relative;padding:150px 16px 34px!important;background:url(/images/pride-rainbow-fan.jpg) center 22%/cover!important;min-height:520px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.tu .who-h{background:rgba(18,18,16,.66);color:#fff!important;border-radius:18px;padding:16px 16px;max-width:440px;backdrop-filter:blur(3px);margin-bottom:14px!important}
+.tu details{width:100%;max-width:440px}
+section#reviews,section.reviews{background:linear-gradient(rgba(20,40,52,.28),rgba(20,40,52,.28)),url(/images/tulum-friends-laughing-over-drinks.jpg) center/cover!important}
+section#reviews h2,section.reviews h2{background:rgba(18,18,16,.7);color:#fff!important;border-radius:18px;padding:16px;max-width:520px;margin-left:auto!important;margin-right:auto!important}
+.gd h2 .l1,.gd h2 .l2{font-size:clamp(26px,7vw,42px)}
+/* fun facts and the friend/host cards: pictures */
+.ab:not(.open) .later{display:none!important}
+.ab .snap figcaption span.later{color:var(--dark);font-weight:500;font-size:var(--t);margin-top:4px}
+.ab .hide{display:none!important}
+section#reviews,section.reviews{background:linear-gradient(rgba(12,26,36,.25),rgba(12,26,36,.45)),url(/images/tulum-lagoon-kayak-sunset-peace-sign.jpeg) center/cover!important}
+.ex{grid-template-columns:1fr!important}
+.ex .big{max-width:520px;width:100%;margin:0 auto;background:var(--bone);border:3px solid var(--dark);border-radius:20px;box-shadow:8px 8px 0 var(--yellow);padding:18px 14px 20px;text-align:center;overflow:hidden}
+.ex .big h2{font:400 clamp(24px,7vw,34px)/1.15 var(--ff)!important;text-transform:uppercase;color:var(--dark)!important;margin:0 0 16px!important;text-wrap:balance}
+.ex .big .snaps{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 2px 16px}
+.ex .big .snap{margin:0;background:#fff;border:3px solid var(--dark);box-shadow:4px 4px 0 var(--dark);padding:6px 6px 8px;rotate:-2deg}
+.ex .big .snap.b{rotate:2deg}
+.ex .big .snap img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.ex .big .snap figcaption b{display:block;padding-top:8px;font:700 var(--t) var(--fb);color:var(--dark)}
+.ex .big .mini-line{font:700 18px/1.4 var(--fb);color:var(--magenta);margin:0 auto 6px;max-width:340px}
+.ex .big .mini-more{font:400 var(--t)/1.5 var(--fb);color:var(--blue);margin:0 auto;max-width:360px}
+.ex .big .go{display:block;margin:14px auto 0!important;max-width:340px;font-size:18px;padding:15px 12px}
+.ex .host{padding:0 0 20px}
+.ex .host .pic{position:relative;margin-bottom:16px}
+.ex .host .pic img{width:100%;height:440px;object-fit:cover;object-position:center 35%;display:block;border-bottom:3px solid var(--dark)}
+.ex .host h2{position:absolute;left:12px;right:12px;bottom:12px;margin:0!important;background:rgba(18,18,16,.68);color:#fff!important;border-radius:16px;padding:14px;backdrop-filter:blur(3px)}
+.ex .host .mini-more{padding:0 16px}
+.ex .host .go{margin-left:16px!important;margin-right:16px!important}
+@media(min-width:860px){.ex{grid-template-columns:repeat(2,minmax(0,520px))!important;justify-content:center;align-items:start}.ab .snaps .snap.wide{grid-column:auto}}
+/* polish */
+.ex .host .go{width:auto!important;max-width:none!important;margin:14px 16px 0!important;box-sizing:border-box}
+.ab .snap.wide.tall img{aspect-ratio:4/5;object-position:center 40%}
+.ab.open .snaps:first-of-type .snap.b,.ab.open .snap.b:has(.later){grid-column:1/-1;display:grid;grid-template-columns:40% minmax(0,1fr);gap:10px;translate:0;rotate:1deg}
+.ab.open .snap.b:has(.later) img{height:100%;aspect-ratio:auto}
+.ab.open .snap.b:has(.later) figcaption{align-self:center}
+.ab.open .snaps:first-of-type .snap.a{grid-column:1/-1;max-width:62%;justify-self:center}
+/* your three words */
+.who-lead .hl{color:inherit;background:linear-gradient(var(--c),var(--c)) 0 85%/0% .5em no-repeat;transition:background-size .35s ease;display:inline-block;font-weight:700}
+.who-lead.lit .hl{background-size:100% .5em;animation:hop .45s cubic-bezier(.34,1.8,.5,1) both}
+.who-lead .hl-sapphic{--c:#ff8fb8}.who-lead .hl-queer{--c:#f5a623}.who-lead .hl-trans{--c:#7fd0f5}
+.who-lead.lit .hl-queer{animation-delay:.08s;transition-delay:.08s}.who-lead.lit .hl-trans{animation-delay:.16s;transition-delay:.16s}
+@keyframes hop{0%{translate:0 0}45%{translate:0 -10px;rotate:-4deg}100%{translate:0 0}}
+/* reviews: the photo is seen, the cards sit under it */
+section#reviews,section.reviews{background:url(/images/tulum-friends-sunset-dock.jpeg) center top/100% 440px no-repeat,var(--blue)!important;padding-top:330px!important}
+@media(min-width:860px){section#reviews,section.reviews{background-size:100% 560px!important;padding-top:440px!important;background-position:center top,0 0!important}}
+@media(prefers-reduced-motion:reduce){.who-lead .hl{background-size:100% .5em;animation:none!important}}
+/* book a tour has a picture */
+section#contact .book-photo{width:100%;max-width:640px;height:300px;object-fit:cover;display:block;margin:0 auto 22px;border:6px solid #fff;box-shadow:8px 8px 0 var(--dark);rotate:-1deg}
+/* badge on the bottom of the pictures */
+.qh .qg{position:relative;margin-bottom:26px}
+.qh .qg .qh-own{position:absolute!important;left:50%;bottom:-20px;margin:0!important;transform:translateX(-50%) rotate(-1.5deg)!important;width:max-content;max-width:92%;z-index:4;font-size:var(--t)}
+/* the group photo */
+.panel.b .picnic{width:100%;max-width:440px;aspect-ratio:1/1;object-fit:cover;object-position:center 70%;display:block;margin:0 auto 14px;border:5px solid #fff;border-radius:12px}
+/* tour photos fill the card instead of stretching it */
+.tours .flagship-row.rows .flagship:not(:has(details[open])) .flag-photo{height:0!important;min-height:100%!important;object-fit:cover!important}
+/* one color for adventure tours, another for food and culture */
+.tours .flagship.c1,.tours .flagship.c2,.tours .flagship.c3,.tours .flagship.c4{background:#e3eff7!important;box-shadow:6px 6px 0 #1b4d6b!important}
+.tours .flagship.c5,.tours .flagship.c6{background:#fbe5ec!important;box-shadow:6px 6px 0 #c8185a!important}
+.tours .flagship .hook{color:#8f0f40!important}
+/* reviews photo: never squashed */
+section#reviews,section.reviews{position:relative;background:var(--blue)!important}
+section#reviews::before,section.reviews::before{content:"";position:absolute;left:0;right:0;top:0;height:440px;background:url(/images/tulum-friends-sunset-dock.jpeg) center 55%/cover no-repeat}
+section#reviews>*,section.reviews>*{position:relative;z-index:1}
+@media(min-width:860px){section#reviews::before,section.reviews::before{height:560px}}
+/* wider screens: photo on top of each tour, no empty space */
+@media(min-width:600px){
+.tours .flagship-row.rows{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:26px!important;max-width:980px;margin-left:auto;margin-right:auto;align-items:stretch}
+.tours .flagship-row.rows .flagship,.tours .flagship-row.rows .flagship:has(details[open]){display:flex!important;flex-direction:column;min-height:0}
+.tours .flagship-row.rows .flagship .flag-photo,.tours .flagship-row.rows .flagship:not(:has(details[open])) .flag-photo,.tours .flagship-row.rows .flagship:has(details[open]) .flag-photo{width:100%!important;height:auto!important;min-height:0!important;aspect-ratio:4/3!important;object-fit:cover!important;border-right:0!important;flex:0 0 auto}
+.tours .flagship-row.rows .flag-body{flex:1;display:flex;flex-direction:column;justify-content:flex-start}
+.tours .flagship-row.rows .flag-body details{margin-top:auto}
+}
+/* reviews: words sit under the photo, photo keeps its shape */
+section#reviews::before,section.reviews::before{height:min(75vw,520px)!important}
+section#reviews,section.reviews{padding-top:calc(min(75vw,520px) + 24px)!important}
+section#reviews h2,section.reviews h2{background:none!important;padding:0!important}
+/* booking box */
+section#contact{text-align:center}
+section#contact>*{margin-left:auto!important;margin-right:auto!important}
+/* computer: photo and words side by side */
+@media(min-width:900px){
+.gr{display:grid!important;grid-template-columns:minmax(0,480px) minmax(0,460px);justify-content:center;column-gap:56px;align-content:center;padding:64px 32px!important}
+.gr>*{grid-column:2}
+.gr>.gr-photo.whole{grid-column:1;grid-row:1/span 12;width:100%!important;max-width:none!important;height:0!important;min-height:100%!important;aspect-ratio:auto!important;object-fit:cover!important;margin:0!important}
+.gd .postcard{max-width:940px!important;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:36px;align-content:center;padding:22px 28px!important}
+.gd .postcard>*{grid-column:2}
+.gd .postcard>.pic{grid-column:1;grid-row:1/span 12;margin:0!important;min-height:380px}
+.gd .postcard>.pic .gd-photo{position:absolute;inset:0;width:100%;height:100%!important;aspect-ratio:auto!important}
+.gd .postcard>.pic .free{left:-22px;right:auto}
+section#contact{display:grid!important;grid-template-columns:minmax(0,480px) minmax(0,440px);justify-content:center;column-gap:56px;align-content:center;text-align:left;padding:64px 32px!important}
+section#contact>*{grid-column:2;margin-left:0!important;margin-right:0!important;justify-self:start}
+section#contact>.book-photo{grid-column:1;grid-row:1/span 6;width:100%!important;max-width:none!important;height:0!important;min-height:100%!important;margin:0!important;justify-self:stretch}
+}
+/* computer: the bigger group box is wide, not a skinny column */
+@media(min-width:900px){
+.panel.b{max-width:920px!important;display:grid;grid-template-columns:400px minmax(0,1fr);column-gap:32px;align-content:center;text-align:left;padding:28px!important}
+.panel.b>*{grid-column:2}
+.panel.b>.picnic{grid-column:1;grid-row:1/span 8;width:100%;max-width:none;margin:0}
+.panel.b p.big,.panel.b p.sm,.tours .panel.b h3{text-align:left;margin-left:0!important}
+}
+.snap img[src*="iglta"]{object-position:50% 72%}
+/* what we eat: picture tiles */
+.eats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:8px auto 14px;max-width:460px}
+.eat{display:flex;flex-direction:column;background:#fff;border:3px solid var(--dark);border-radius:14px;box-shadow:4px 4px 0 var(--dark);overflow:hidden}
+.eat img,.eat .eat-icon{width:100%;aspect-ratio:1/1;object-fit:cover;display:flex;align-items:center;justify-content:center}
+.eat .eat-icon{background:var(--magenta)}
+.eat .eat-icon svg{width:52%;height:auto}
+.eat b{flex:1;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px 8px;font:700 var(--t)/1.3 var(--fb);color:var(--dark)}
+.eats .eat-diet{grid-column:1/-1;margin:2px 0 0!important;text-align:center;font:700 var(--t)/1.4 var(--fb);color:var(--dark)}
+/* badge sits right under the headline */
+.qh .qh-words .qh-own{display:table!important;position:static!important;transform:rotate(-1.5deg)!important;margin:4px auto 14px!important}
+@media(min-width:900px){.qh .qh-words .qh-own{margin-left:0!important}}
+/* see more adventure tours */
+.tours details.more-tours{max-width:640px;margin:12px auto 4px}
+.tours details.more-tours[open]{background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
+.tours details.more-tours>.ac-in{padding:12px 0 0!important}
+@media(min-width:900px){.tours details.more-tours[open]{max-width:none}}
+.tours details.more-tours .flagship p.hook{font-weight:700!important;line-height:1.35!important}
+.tours details.more-tours .flagship p.price{font-size:var(--t)!important;font-weight:700!important;line-height:1.45!important}
+/* no empty band under the hero pictures now that the badge moved up */
+.qh .qg{margin-bottom:0!important}
+@media(max-width:859px){.qh{padding-bottom:18px!important}}
+/* the three words stay put; only the color underline shows */
+.who-lead.lit .hl{animation:none!important}

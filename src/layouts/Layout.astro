@@ -93,10 +93,10 @@ const PIXEL_ID = '1631971857414818';
       <a href="/about/" class="nav-mobile-only">About</a>
       <a href="/blog/queer-tulum-recommendations/">Free Tulum Guide</a>
       <a href="/tours/">Tours</a>
-      <a href="/group-trips/">Group Trips</a>
-      <a href="/wpath-2026/">WPATH</a>
-      <a href="/blog/">Local Insights</a>
+      <a href="/birding/">Birding Trip</a>
+      <a href="/blog/">Tulum Tips</a>
       <a href="/book/" class="nav-book">Book</a>
+      <label for="nav-toggle" class="nav-close">Close &times;</label>
     </div>
   </nav>
 
@@ -114,16 +114,15 @@ const PIXEL_ID = '1631971857414818';
       <li><a href="/work-with-me/">Work With Me</a></li>
       <li><a href="/blog/queer-tulum-recommendations/">Free Tulum Guide</a></li>
       <li><a href="/tours/">Tours</a></li>
-      <li><a href="/group-trips/">Group Trips</a></li>
-      <li><a href="/wpath-2026/">WPATH 2026</a></li>
-      <li><a href="/blog/">Local Insights</a></li>
+      <li><a href="/birding/">Birding Trip</a></li>
+      <li><a href="/blog/">Tulum Tips</a></li>
       <li><a href="/book/">Book</a></li>
       <li><a href="/policies/">Policies</a></li>
       <li><a href="/privacy/">Privacy</a></li>
       <li><a href="https://instagram.com/queerness_experiences_tulum">Instagram</a></li>
     </ul>
     <div class="femail">info@queernessexperiences.com</div>
-    <p class="ftrack" style="font-size:12px;opacity:.7;margin:10px 0 0;max-width:640px;line-height:1.5;">This site uses cookies and tools from Meta, Google and Microsoft to measure visits and ads. <a href="/privacy/" style="text-decoration:underline;color:inherit;">How we use them</a></p>
+    <p class="ftrack" style="font-size:var(--t);opacity:.7;margin:10px 0 0;max-width:640px;line-height:1.5;">This site uses cookies and tools from Meta, Google and Microsoft to measure visits and ads. <a href="/privacy/" style="text-decoration:underline;color:inherit;">How we use them</a></p>
   </footer>
 
   <button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
@@ -174,17 +173,6 @@ const PIXEL_ID = '1631971857414818';
     updateArrows();
   </script>
   <script>
-    // Subtle fade-up as sections scroll into view.
-    document.documentElement.classList.add('js');
-    const targets = document.querySelectorAll('section h2, .sec-eye, .flagship, .gfact, .gcamp, .camp-type, .activity-group, .qtile, .cred, .rcard, .btn-groups');
-    if ('IntersectionObserver' in window) {
-      const io = new IntersectionObserver((entries) => {
-        entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-      }, { threshold: 0.08 });
-      targets.forEach((t) => { t.classList.add('reveal'); io.observe(t); });
-    }
-  </script>
-  <script>
     // Close any opened review (and its Read more steps) once the reviews scroll out of view.
     if ('IntersectionObserver' in window) {
       const rio = new IntersectionObserver((entries) => {
@@ -232,5 +220,5 @@ const PIXEL_ID = '1631971857414818';
       }, true);
     })();
   </script>
-</body>
+  </body>
 </html>

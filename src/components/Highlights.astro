@@ -36,19 +36,19 @@ const noun = trips ? 'trip' : 'tour';
 .expect-toggle{position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none;}
 .expect-tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
 .expect-tile{background:var(--white);border:3px solid var(--dark);box-shadow:4px 4px 0 var(--yellow);padding:12px;display:flex;flex-direction:column;gap:5px;}
-.expect-tile strong{font-family:var(--ff);font-size:16px;line-height:1.1;text-transform:uppercase;color:var(--dark);font-weight:400;}
-.expect-tile span{font-size:14.5px;line-height:1.4;color:var(--dark);}
-.expect-story{font-size:16.5px;line-height:1.5;color:var(--dark);margin:0 0 var(--s-sm);max-width:720px;}
+.expect-tile strong{font-family:var(--ff);font-size:var(--t);line-height:1.1;text-transform:uppercase;color:var(--dark);font-weight:400;}
+.expect-tile span{font-size:var(--t);line-height:1.4;color:var(--dark);}
+.expect-story{font-size:var(--t);line-height:1.5;color:var(--dark);margin:0 0 var(--s-sm);max-width:720px;}
 .expect-link{color:var(--magenta);font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap;}
 .expect-extra{padding:10px 12px;}
 .expect-extra span{display:none;}
 .expect-toggle:checked ~ .expect-tiles .expect-extra span{display:block;}
 .expect-chips-extra{display:none;margin-top:var(--s-sm);}
 .expect-toggle:checked ~ .expect-chips-extra{display:block;}
-.expect-k{font-family:var(--fb);font-weight:700;font-size:13px;letter-spacing:0.06em;text-transform:uppercase;color:var(--magenta);margin:var(--s-sm) 0 0;}
+.expect-k{font-family:var(--fb);font-weight:700;font-size:var(--t);letter-spacing:0.06em;text-transform:uppercase;color:var(--magenta);margin:var(--s-sm) 0 0;}
 .expect-chips-extra .food-chips{margin-top:10px;}
 .expect-chips-extra .food-chip{background:transparent;border:2px solid var(--dark);}
-.expect-more-label{display:inline-block;margin-top:var(--s-sm);font-family:var(--fb);font-size:14px;font-weight:700;color:var(--dark);border-bottom:2px solid var(--dark);padding-bottom:2px;cursor:pointer;}
+.expect-more-label{display:inline-block;margin-top:var(--s-sm);font-family:var(--fb);font-size:var(--t);font-weight:700;color:var(--dark);border-bottom:2px solid var(--dark);padding-bottom:2px;cursor:pointer;}
 .expect-more-label .em-close{display:none;}
 .expect-toggle:checked ~ .expect-more-label .em-open{display:none;}
 .expect-toggle:checked ~ .expect-more-label .em-close{display:inline;}
@@ -57,7 +57,7 @@ const noun = trips ? 'trip' : 'tour';
   .expect-tiles{grid-template-columns:repeat(3,1fr);gap:16px;}
   .expect-tile{padding:16px;}
   .expect-tile strong{font-size:19px;}
-  .expect-tile span{font-size:15.5px;}
+  .expect-tile span{font-size:var(--t);}
   .expect-extra{padding:16px;}
   .expect-extra span{display:block;}
   .expect-mobile-only{display:none;}

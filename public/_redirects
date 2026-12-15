@@ -17,8 +17,8 @@
 /faqs                           /                                       301
 /coming-soon-01                 /thank-you                              301
 
-/queer-mexico-city-tours        /group-trips                            301
-/event-list                     /group-trips                            301
+/queer-mexico-city-tours        /birding                            302
+/event-list                     /birding                            302
 
 # BLOG POSTS
 # Your best-performing URL (currently the "safe & friendly" content) — redirecting
@@ -32,3 +32,9 @@
 /blog/is-tulum-safe-for-queer-trans-travelers  /blog/is-tulum-queer-trans-friendly  301
 
 /images/friendly.jpeg  /images/is-tulum-lgbtq-friendly-queer-travelers-hero.jpeg  301
+
+# HIDDEN Dec 2026: group trips pages are kept in src/pages/_*.astro. Delete these lines to bring them back.
+/group-trips        /birding   302
+/group-trips/*      /birding   302
+/bring-your-group   /birding   302
+/bring-your-group/* /birding   302
