@@ -1,21 +1,33 @@
 ---
 import Layout from '../layouts/Layout.astro';
 ---
-<Layout title="Tulum Birding Trip List, February | Queerness Experiences" description={"Join the list for the February queer birding trip in Tulum and get the early bird rate. 3 birding outings, 4 to 6 queer birders."}>
+<Layout title="Apply: Tulum Birding Trip, February | Queerness Experiences" description={"Apply to join the February queer birding trip in Tulum and get the early bird rate. 3 birding outings, 4 to 6 queer birders."}>
 <div class="rx">
-<section class="rx-top" style="background-image:url(/images/tulum-lagoon-birdwatching-binoculars.jpeg)">
+<section class="rx-top">
+  <img class="rx-photo" src="/images/tulum-lagoon-birdwatching-binoculars.jpeg" alt="Santi looking through binoculars across a lagoon near Tulum">
   <div class="rx-panel">
     <p class="rx-eye">Early bird rate &middot; February</p>
-    <h1>Join the February queer birding trip list</h1>
+    <h1>Apply to join the February queer birding group</h1>
   </div>
 </section>
 
 <section class="rx-sec rx-bone" id="waitlist">
+  <div class="wl-cols">
+  <div class="wl-info">
   <div class="rx-facts">
     <div><b>2</b>days</div>
     <div><b>3</b>birding outings</div>
     <div><b>4&ndash;6</b>queer birders</div>
   </div>
+  <p class="noexp">No previous birding experience necessary.</p>
+  <div class="rx-price">
+    <p>We&rsquo;re still finalizing the budget. Right now we&rsquo;re looking at about</p>
+    <p class="amt">$675 to $750</p>
+    <p>USD per person, without flights or lodging. Sliding scale available.</p>
+    <p>Anyone who books before mid-January gets the early bird rate.</p>
+  </div>
+  </div>
+  <div class="wl-form">
   <form class="form" name="camp-queerness-waitlist" method="POST" data-netlify="true" action="/thank-you">
     <input type="hidden" name="form-name" value="camp-queerness-waitlist" />
     <input type="hidden" name="camp" value="Birding Camp, Tulum" />
@@ -27,9 +39,48 @@ import Layout from '../layouts/Layout.astro';
     <div><label class="fl">Email</label><input class="fi" type="email" name="email" placeholder="your@email.com" required></div>
     <div><label class="fl">Phone (optional)</label><input class="fi" type="tel" name="phone" placeholder="+1 555 123 4567"></div>
     <div><label class="fl">Anything you want to tell me? (optional)</label><textarea class="fi" name="reason" rows="3" style="resize:vertical;font-family:var(--fb);"></textarea></div>
-    <button type="submit" class="rx-btn">Join the February list &rarr;</button>
+    <label class="callpick"><input type="checkbox" name="wants-call" value="yes" id="wants-call"> I&rsquo;d like a call first</label>
+    <div class="calltimes"><label class="fl">Best days and times for a call</label><input class="fi" type="text" name="call-times"></div>
+    <button type="submit" class="rx-btn">Apply to join&nbsp;&rarr;</button>
   </form>
   <p style="margin-top:16px">I&rsquo;ll reply within 24 to 72 hours (73 if I&rsquo;m out exploring).</p>
+  </div>
+  </div>
 </section>
 </div>
+<script is:inline>
+  if (new URLSearchParams(location.search).get('call')) {
+    document.getElementById('wants-call').checked = true;
+    document.querySelector('.rx-top h1').textContent = 'Schedule a call with me';
+    document.querySelector('.rx .form .rx-btn').textContent = 'Request a call \u2192';
+  }
+</script>
 </Layout>
+
+<style is:global>
+  .rx .rx-facts div{background:none;border:0;border-radius:0;box-shadow:none;padding:0 8px}
+  .rx .rx-facts div+div{border-left:2px solid var(--dark)}
+  .rx .form>.callpick,.rx .form>.calltimes{grid-column:1/-1}
+  .rx .callpick{display:flex;align-items:center;gap:12px;font:700 var(--t)/1.4 var(--fb);color:var(--dark);cursor:pointer}
+  .rx .callpick input{width:24px;height:24px;flex:0 0 auto;accent-color:var(--blue)}
+  .rx .calltimes{display:none}
+  .rx .form:has(#wants-call:checked) .calltimes{display:block}
+.rx p.noexp{text-align:center;font-weight:700;font-size:20px;margin:0 auto 22px}
+.rx .rx-price{text-align:center;max-width:640px;margin:0 auto 28px;padding:0 4px}
+.rx .rx-price p{font-size:20px;line-height:1.5;margin:0 0 6px}
+.rx .rx-price p.amt{font:400 clamp(32px,9vw,46px)/1.2 var(--ff);color:var(--magenta);white-space:nowrap}
+.rx .rx-top{display:flex;flex-direction:column;min-height:0;padding:0}
+.rx .rx-top img.rx-photo{display:block;width:100%;aspect-ratio:1/1;max-height:440px;object-fit:cover;object-position:100% 65%}
+.rx .rx-top .rx-panel{background:var(--blue)!important;border:0;border-radius:0;box-shadow:none;max-width:none;width:100%;padding:22px 20px 26px;text-align:center}
+.rx .wl-form>p{text-align:center}
+.rx .rx-top h1{text-wrap:balance;font-size:28px;line-height:1.15}
+@media(min-width:900px){.rx .rx-top h1{font-size:44px}}
+@media(min-width:900px){
+.rx .rx-top{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+.rx .rx-top .rx-panel{grid-column:1;grid-row:1;display:flex;flex-direction:column;justify-content:center;padding:40px 48px}
+.rx .rx-top img.rx-photo{grid-column:2;grid-row:1;aspect-ratio:auto;height:520px;max-height:none;object-position:100% 72%}
+.rx .wl-cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;max-width:1160px;margin:0 auto;align-items:start}
+.rx .wl-cols .form{margin-top:0}
+.rx .rx-price p:not(.amt),.rx p.noexp{font-size:23px}
+}
+</style>
