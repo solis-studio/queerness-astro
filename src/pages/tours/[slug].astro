@@ -76,10 +76,16 @@ const ld = {
   provider: { '@type': 'Organization', name: 'Queerness Experiences', url: 'https://queernessexperiences.com' },
   ...(t.price ? { offers: { '@type': 'Offer', priceCurrency: 'USD', price: String((t.priceMxn.match(/\$(\d+)/) || [])[1]), availability: 'https://schema.org/InStock', url: `https://queernessexperiences.com/tours/${t.slug}/` } } : {}),
 };
+const crumbs = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [['Home', '/'], ['Tours', '/tours/'], [t.name, `/tours/${t.slug}/`]].map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `https://queernessexperiences.com${path}` })),
+};
 ---
 <Layout title={`${t.seoTitle} | Queerness Experiences`} description={t.seoDescription} image={`https://queernessexperiences.com${t.photo}`}>
 <link rel="stylesheet" href="/redesign.css?v=86" />
 <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+<script type="application/ld+json" set:html={JSON.stringify(crumbs)} />
 
 <header class="qh tq">
   <div class="qh-in">

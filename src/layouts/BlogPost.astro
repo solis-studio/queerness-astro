@@ -27,8 +27,21 @@ const faqSchema = faq && faq.length > 0 ? {
     acceptedAnswer: { '@type': 'Answer', text: item.a },
   })),
 } : null;
+
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: title,
+  description,
+  datePublished: pubDate.toISOString().slice(0, 10),
+  dateModified: (updatedDate || pubDate).toISOString().slice(0, 10),
+  author: { '@type': 'Person', name: 'Santi Solis', url: 'https://queernessexperiences.com/about/' },
+  publisher: { '@type': 'Organization', name: 'Queerness Experiences', url: 'https://queernessexperiences.com' },
+  ...(heroImage ? { image: `https://queernessexperiences.com${heroImage}` } : {}),
+};
 ---
 <Layout title={`${seoTitle || title} | Queerness Experiences`} description={description} image={heroImage ? `https://queernessexperiences.com${heroImage}` : undefined}>
+  <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
   {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
   <article class={`post${isRecsPost ? ' post-wide' : ''}`}>
     <p class="post-kicker">Queer Tulum Guide</p>
