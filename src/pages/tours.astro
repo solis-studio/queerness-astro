@@ -17,6 +17,12 @@ const card = (slug) => {
 };
 const adventure = ['secret-cenote','muyil-river-float','intro-to-cenotes-tour','monkey-spotting-lagoon-jungle-adventure'].map(card);
 const culture = ['stories-behind-the-storefronts','food-tour'].map(card);
+const toursLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'Queerness Experiences tours in Tulum',
+  itemListElement: [...adventure, ...culture].map(({ t, m }, i) => ({ '@type': 'ListItem', position: i + 1, name: m.name, url: `https://queernessexperiences.com/tours/${t.slug}/` })),
+};
 const strip = [
   { src: '/images/negro-huitlacoche-spread.jpg', alt: 'Grilled corn in a husk, a blue corn quesadilla and a pineapple cocktail on a wooden table at Negro Huitlacoche in Tulum', pos: 'center 35%' },
   { src: '/images/tours-gallery-boat.jpg', alt: 'Boating through the mangroves' },
@@ -29,7 +35,8 @@ const strip = [
 ];
 ---
 
-<Layout title="Queer-Led Tulum Tours: Cenotes & Food | Queerness Experiences" description="Cenote, river float, and food tours created by a queer, nonbinary Mexican. Small groups, your own pace, dietary needs handled. 5.0★ from 24 Google reviews.">
+<Layout title="LGBTQ+ Tulum Tours, Queer-Led: Cenotes & Food | Queerness Experiences" description="Cenote, river float, and food tours created by a queer, nonbinary Mexican. Small groups, your own pace, dietary needs handled. 5.0★ from 24 Google reviews.">
+<script type="application/ld+json" set:html={JSON.stringify(toursLd)} />
 <link rel="stylesheet" href="/redesign.css?v=86">
 
 <header class="qh"><div class="qh-in"><div class="qh-words"><h1>LGBTQ+ Tulum Tours</h1><p class="qh-sub">Curated for sapphic, queer, and trans people. Every tour is small and personal, often just your group. Couples, friends, and solo travelers are all welcome.</p><a class="qh-proof" href="https://maps.google.com/?cid=11156748373462575554" target="_blank" rel="noopener"><span>★★★★★</span> 5.0 · 24 Google reviews</a><a class="go light qh-go" href="#tour-slides">See the tours ↓</a></div><div class="qg"><img src="/images/tulum-couple-laughing-jungle-trail.jpeg" alt="Two people laughing on a jungle trail near Tulum"><img src="/images/tulum-kayak-sunset-lagoon.jpg" alt="Two travelers kayaking at sunset on a lagoon in Tulum"></div></div></header>

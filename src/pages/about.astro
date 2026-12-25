@@ -1,8 +1,23 @@
 ---
 import Layout from '../layouts/Layout.astro';
----
-<Layout image="https://queernessexperiences.com/images/santi-hero-tulum.jpg" title="About Santi Solis | Queer Tulum Tours | Queerness Experiences" description={"Meet Santi Solis (they/them): queer, trans and Mexican-born, in Tulum since 2017. Former UCLA wildlife biologist and founder of Queerness Experiences."}>
 
+const aboutLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  url: 'https://queernessexperiences.com/about/',
+  mainEntity: {
+    '@type': 'Person',
+    name: 'Santi Solis',
+    description: 'Queer, nonbinary, Mexican, and living in Tulum since 2017. Creates travel experiences for queer, trans, and nonbinary people.',
+    image: 'https://queernessexperiences.com/images/santi-hero-tulum.jpg',
+    homeLocation: { '@type': 'City', name: 'Tulum' },
+    worksFor: { '@type': 'TravelAgency', name: 'Queerness Experiences', url: 'https://queernessexperiences.com' },
+  },
+};
+---
+<Layout image="https://queernessexperiences.com/images/santi-hero-tulum.jpg" title="About Santi Solis | LGBTQ+ & Queer Tulum Tours | Queerness Experiences" description={"Meet Santi Solis (they/them): queer, trans and Mexican-born, in Tulum since 2017. Former UCLA wildlife biologist and founder of Queerness Experiences."}>
+
+<script type="application/ld+json" set:html={JSON.stringify(aboutLd)} />
 <section class="guide about-hero" id="about" style="border-top:none;position:relative;overflow:hidden;">
   <div class="shape-y"></div>
   <div class="shape-t"></div>

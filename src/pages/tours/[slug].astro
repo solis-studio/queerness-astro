@@ -82,7 +82,7 @@ const crumbs = {
   itemListElement: [['Home', '/'], ['Tours', '/tours/'], [t.name, `/tours/${t.slug}/`]].map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `https://queernessexperiences.com${path}` })),
 };
 ---
-<Layout title={`${t.seoTitle} | Queerness Experiences`} description={t.seoDescription} image={`https://queernessexperiences.com${t.photo}`}>
+<Layout title={`${t.seoTitle} for LGBTQ+ People | Queerness Experiences`} description={t.seoDescription} image={`https://queernessexperiences.com${t.photo}`}>
 <link rel="stylesheet" href="/redesign.css?v=86" />
 <script type="application/ld+json" set:html={JSON.stringify(ld)} />
 <script type="application/ld+json" set:html={JSON.stringify(crumbs)} />
@@ -90,7 +90,7 @@ const crumbs = {
 <header class="qh tq">
   <div class="qh-in">
     <div class="qh-words">
-      <h1>{t.name}{!t.name.includes('Tulum') && <span class="h1-place"> in Tulum</span>}</h1>
+      <h1>{t.name}<span class="h1-place">{!t.name.includes('Tulum') && ' in Tulum'} for LGBTQ+ people</span></h1>
       <p class="tq-lead" set:html={lead} />
       {more.length > 0 && <p class="qh-sub" set:html={more.join(' ')} />}
       <a class="qh-proof" href="https://maps.google.com/?cid=11156748373462575554" target="_blank" rel="noopener"><span>★★★★★</span> 5.0 · 24 Google reviews</a>
