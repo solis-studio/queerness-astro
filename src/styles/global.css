@@ -24,7 +24,7 @@ html{overflow-x:hidden;max-width:100vw;}
   --ff:'Archivo Black','Space Grotesk',sans-serif;
   --fb:'Space Grotesk',sans-serif;
 }
-body{background:var(--white);color:var(--dark);font-family:var(--fb);font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;max-width:100vw;position:relative;}
+body{background:var(--white);color:var(--dark);font-family:var(--fb);font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;overflow-x:clip;max-width:100vw;position:relative;}
 a{color:inherit;text-decoration:none;}
 img{display:block;max-width:100%;}
 
@@ -464,7 +464,7 @@ nav .nav-r a.nav-book{grid-column:1/-1;background:#fff;color:var(--magenta)!impo
 .rx{text-align:center;color:var(--blue);overflow:hidden}
 .rx h1,.rx h2{font-family:var(--ff);text-transform:uppercase;line-height:1.1;text-wrap:balance}
 .rx-top{position:relative;min-height:440px;display:flex;align-items:flex-end;justify-content:center;padding:20px 16px;background-size:cover;background-position:center}
-.rx-top .rx-panel{background:rgba(18,18,16,.66);backdrop-filter:blur(3px);border-radius:20px;padding:18px 18px 20px;max-width:560px;width:100%;color:#fff}
+.rx-top .rx-panel{background:rgba(27,77,107,.94);border:4px solid #fff;box-shadow:6px 6px 0 rgba(0,0,0,.25);border-radius:20px;padding:18px 18px 20px;max-width:560px;width:100%;color:#fff}
 .rx-top h1{font-size:clamp(30px,8vw,54px);color:#fff;margin:0}
 .rx-eye{font-family:var(--fb);font-weight:700;font-size:var(--t);margin:0 0 8px}
 .rx-sec{padding:40px 16px}
@@ -588,3 +588,15 @@ footer .ftrack{margin:0!important;line-height:1.35}
 }
 
 @media(max-width:719px){footer .ftrack{padding-right:52px}}
+
+/* big screens: scale every page up so it fills a desktop monitor (same as the home page) */
+@media(min-width:1280px){body{zoom:1.1}}
+@media(min-width:1440px){body{zoom:1.15}}
+@media(min-width:1680px){body{zoom:1.25}}
+@media(min-width:1900px){body{zoom:1.3}}
+
+/* privacy + policies: heading, intro and accordion share one left edge, one reading column */
+@media(min-width:860px){
+  #privacy>*,#policies>*{max-width:760px!important;margin-left:auto!important;margin-right:auto!important}
+  #privacy>p,#policies>p{max-width:760px!important}
+}

@@ -103,27 +103,30 @@ const PIXEL_ID = '1631971857414818';
   <!-- PAGE CONTENT -->
   <slot />
 
-  <!-- SHARED FOOTER -->
-  <footer>
-    <a href="/" class="flogo" style="display:flex;align-items:center;gap:8px;">
-      <img src="/images/toucan-logo.png" alt="Queerness Experiences toucan logo" style="width:28px;height:auto;">
-      Queerness Experiences
-    </a>
+  <!-- SHARED FOOTER: short on purpose. The main pages are already in the top menu. -->
+  <footer class="sf" id="foot">
+    <a href="/" class="flogo"><img src="/images/toucan-logo.png" alt="Queerness Experiences toucan logo">Queerness Experiences</a>
     <ul class="flinks">
       <li><a href="/about/">About</a></li>
       <li><a href="/work-with-me/">Work With Me</a></li>
-      <li><a href="/blog/queer-tulum-recommendations/">Free Tulum Guide</a></li>
-      <li><a href="/tours/">Tours</a></li>
-      <li><a href="/birding/">Birding Trip</a></li>
-      <li><a href="/blog/">Tulum Tips</a></li>
-      <li><a href="/book/">Book</a></li>
-      <li><a href="/policies/">Policies</a></li>
-      <li><a href="/privacy/">Privacy</a></li>
+      <li><a href="/policies/">Terms &amp; Privacy</a></li>
       <li><a href="https://instagram.com/queerness_experiences_tulum">Instagram</a></li>
     </ul>
-    <div class="femail">info@queernessexperiences.com</div>
-    <p class="ftrack" style="font-size:var(--t);opacity:.7;margin:10px 0 0;max-width:640px;line-height:1.5;">This site uses cookies and tools from Meta, Google and Microsoft to measure visits and ads. <a href="/privacy/" style="text-decoration:underline;color:inherit;">How we use them</a></p>
+    <a class="femail" href="mailto:info@queernessexperiences.com">info@queernessexperiences.com</a>
   </footer>
+  <style is:global>
+    body footer.sf{display:flex;flex-direction:column;flex-wrap:nowrap;align-items:center;text-align:center;gap:12px!important;padding:24px 16px 84px!important;}
+    body footer.sf .flogo{display:flex;align-items:center;gap:8px;}
+    body footer.sf .flogo img{width:28px;height:auto;}
+    body footer.sf .flinks{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 11px!important;flex:0 0 auto;margin:0;padding:0;list-style:none;}
+    body footer.sf .flinks a,body footer.sf .femail,body footer.sf .flogo{color:#fff!important;}
+    body footer.sf .flinks a,body footer.sf .femail{font-size:16px;text-decoration:none;}
+    body footer.sf a:hover,body footer.sf a:focus-visible{color:var(--yellow)!important;text-decoration:underline;}
+    @media (min-width:720px){
+      body footer.sf{flex-direction:row;flex-wrap:wrap;justify-content:space-between;text-align:left;gap:14px 32px!important;padding:28px 96px 22px 40px!important;}
+      body footer.sf .flinks{gap:8px 28px!important;}
+    }
+  </style>
 
   <button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
   <script>

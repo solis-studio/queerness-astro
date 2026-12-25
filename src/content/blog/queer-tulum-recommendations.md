@@ -30,7 +30,7 @@ faq:
 
 I'm Santi (they/them): queer, nonbinary, Mexican, and <strong>in Tulum since 2017</strong>.
 
-I lead queer and trans travelers around the town I actually live in. These are <strong>the places I go with my friends</strong>. This is what everyday life here looks like.
+I create experiences for queer and trans travelers in the town I actually live in. These are <strong>the places I go with my friends</strong>. This is what everyday life here looks like.
 
 <div class="post-two-col">
   <div>
@@ -69,7 +69,7 @@ I lead queer and trans travelers around the town I actually live in. These are <
   <p class="post-sell-eye">Ready to see the real Tulum?</p>
   <p class="post-sell-h">Explore it with a local.</p>
   <div class="post-sell-btns">
-    <a href="/tours/" class="post-sell-btn post-sell-btn-m"><strong>Small-Group Tours</strong><span>Cenotes, river floats, and food tours with a queer Tulum local, for sapphic, queer, and trans travelers.</span><em>See the Tours →</em></a>
+    <a href="/tours/" class="post-sell-btn post-sell-btn-m"><strong>Small-Group Tours</strong><span>Cenotes, river floats, and food tours created by a queer, nonbinary Mexican, for sapphic, queer, and trans travelers.</span><em>See the Tours →</em></a>
     <a href="https://queernessexperiences.gumroad.com/l/lgbtq-tulum-guide" class="post-sell-btn post-sell-btn-y"><strong>The Full Guidebook</strong><span>Exploring on your own? 3-4 days, fully planned out.</span><em>Get the Guidebook →</em></a>
   </div>
 </div>
@@ -144,7 +144,7 @@ I lead queer and trans travelers around the town I actually live in. These are <
 
 <a href="/tours/secret-cenote/" style="display:block;background:var(--blue);border:3px solid var(--dark);box-shadow:5px 5px 0 var(--dark);padding:24px;margin:var(--s-md) 0;text-decoration:none;text-align:center;">
   <img class="post-card-cover" src="/images/secret-cenote-entrance.jpg" alt="Stepping down a wooden ladder into a hidden cenote entrance covered in ferns near Tulum" style="display:block;width:calc(100% + 48px);max-width:none;margin:-24px -24px 18px;aspect-ratio:4/3;object-fit:cover;object-position:center 85%;border-bottom:3px solid var(--dark);" loading="lazy">
-  <p style="font-size:18px;font-weight:700;color:var(--white);margin-bottom:14px;">Want a local guide to take you to secret spots?</p>
+  <p style="font-size:18px;font-weight:700;color:var(--white);margin-bottom:14px;">Want to see some secret spots?</p>
   <span style="display:inline-block;background:var(--yellow);color:var(--dark);padding:12px 22px;font-weight:700;font-size:var(--t);text-transform:uppercase;letter-spacing:0.04em;">See the Secret Cenote Tour →</span>
 </a>
 

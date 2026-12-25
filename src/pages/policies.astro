@@ -1,13 +1,14 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Policies from '../components/Policies.astro';
+import PrivacyList from '../components/PrivacyList.astro';
 ---
-<Layout title="Policies and Liability Release | Queerness Experiences" description={"Cancellation policy, acceptance of risk, documentation, and other policies for Queerness Experiences tours and group trips in Tulum."}>
+<Layout title="Terms and Privacy | Queerness Experiences" description={"Cancellation policy, acceptance of risk, documentation, and other policies for Queerness Experiences tours and group trips in Tulum."}>
 
 <section class="faq" id="policies">
   <p class="sec-eye">Before you book</p>
-  <h1 style="font-family:var(--ff);font-size:36px;line-height:1.14;color:var(--dark);text-transform:uppercase;margin-bottom:var(--s-sm);">Policies and<br>disclaimers</h1>
-  <p style="font-size:var(--t);line-height:1.65;color:var(--muted);max-width:640px;margin-bottom:var(--s-md);">The details for our tours and group trips. Questions about any of this? Ask before you book.</p>
+  <h1 style="font-family:var(--ff);font-size:36px;line-height:1.14;color:var(--dark);text-transform:uppercase;margin-bottom:var(--s-sm);">Terms<br>and privacy</h1>
+  <p style="font-size:var(--t);line-height:1.65;color:var(--muted);margin-bottom:var(--s-md);">The details for our tours and group trips. Questions about any of this? Ask before you book.</p>
   <div class="faq-list">
     <div class="faq-item">
       <input type="checkbox" id="pol-deposit">
@@ -26,6 +27,9 @@ import Policies from '../components/Policies.astro';
     </div>
   </div>
   <Policies prefix="pol" heading={false} />
+  <h2 id="privacy" style="font-family:var(--ff);font-size:24px;text-transform:uppercase;color:var(--dark);margin-top:var(--s-md);margin-bottom:var(--s-sm);">Privacy</h2>
+  <p style="font-size:var(--t);line-height:1.65;color:var(--muted);margin-bottom:var(--s-md);">What we collect on this site and why, including the cookies we use to measure visits and ads.</p>
+  <PrivacyList />
 </section>
 
 </Layout>

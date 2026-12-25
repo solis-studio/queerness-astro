@@ -7,6 +7,7 @@ import Layout from '../layouts/Layout.astro';
   <p class="sec-eye">Got it!</p>
   <h1>Thank you so much.<br>I'll get back to you ASAP.</h1>
   <p class="contact-lead">I'll let you know what activities I'm doing.</p>
+  <img class="ty-photo" src="/images/group-trips-photo.jpg" alt="Santi with a group of happy travelers in Tulum" loading="lazy">
 </section>
 
 </Layout>
@@ -14,4 +15,13 @@ import Layout from '../layouts/Layout.astro';
 <style>
   #thanks > *{margin-left:0 !important;margin-right:0 !important;}
   #thanks .contact-lead{max-width:720px;}
+  .ty-photo{display:none}
+  @media(min-width:860px){
+    #thanks{display:grid !important;grid-template-columns:1.1fr .9fr;column-gap:56px;grid-template-rows:1fr auto auto auto 1fr;row-gap:0;align-items:start;min-height:520px !important;max-width:none}
+    #thanks > .sec-eye{grid-row:2}
+    #thanks > h1{grid-row:3}
+    #thanks > .contact-lead{grid-row:4}
+    #thanks > *{grid-column:1;max-width:none}
+    #thanks > img.ty-photo{display:block;grid-column:2;grid-row:1 / span 5;align-self:center;width:100%;max-width:420px;justify-self:center;aspect-ratio:4/3;object-fit:cover;border:5px solid #fff;border-radius:6px;box-shadow:0 8px 0 rgba(26,26,24,.85);transform:rotate(1.5deg)}
+  }
 </style>

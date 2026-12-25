@@ -34,6 +34,14 @@
       ns.forEach(n => { n.style.minHeight = h + 'px'; });
     }));
   });
+  $$('.tstrip-track').forEach(track => {
+    const box = document.createElement('div'); box.className = 'strip-wrap'; track.before(box); box.append(track);
+    const go = document.createElement('button'); go.type = 'button'; go.className = 'strip-go'; box.append(go);
+    const end = () => track.scrollLeft >= track.scrollWidth - track.clientWidth - 8;
+    const fit = () => { go.hidden = track.scrollWidth <= track.clientWidth + 8; go.textContent = end() ? '\u2190' : '\u2192'; go.setAttribute('aria-label', end() ? 'Back to the first photo' : 'See more photos'); };
+    go.onclick = () => end() ? track.scrollTo({ left: 0, behavior: 'smooth' }) : track.scrollBy({ left: track.clientWidth * 0.75, behavior: 'smooth' });
+    track.addEventListener('scroll', fit, { passive: true }); addEventListener('resize', fit); addEventListener('load', fit); fit();
+  });
   align(); addEventListener('load', align); addEventListener('resize', align); document.fonts.ready.then(align);
   document.addEventListener('toggle', align, true);
   if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -42,8 +50,10 @@
       seen.unobserve(n); n.style.setProperty('--d', wait + 'ms'); n.classList.add('popped');
       setTimeout(() => n.classList.remove('pop', 'popped'), wait + 350);
     }), { threshold: 0 });
-    $$('.who-lead, .want, .who .go, .ab .snap, .ab .fact, .tu .who-h, .joke, .life-h, .panel, .flagship, .gr .gr-photo, .trip, .gd .postcard, .ex .big').forEach(n => { n.classList.remove('reveal'); n.classList.add('pop'); seen.observe(n); });
+    $$('.who-lead, .want, .who .go, .ab .snap, .ab .fact, .tu .who-h, .joke, .life-h, .panel, .flagship, .gr .gr-over, .trip, .gd .postcard, .ex .big').forEach(n => { n.classList.remove('reveal'); n.classList.add('pop'); seen.observe(n); });
   }
   const hl = new IntersectionObserver(list => list.filter(e => e.isIntersecting).forEach(e => { hl.unobserve(e.target); e.target.classList.add('lit'); }), { threshold: 0.6 });
   $$('.who-lead').forEach(n => hl.observe(n));
 })();
+
+(function(){var n=document.querySelector('nav');if(!n)return;function h(){document.documentElement.style.setProperty('--navh',n.offsetHeight+'px')}h();addEventListener('resize',h);addEventListener('load',h)})();

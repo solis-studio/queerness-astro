@@ -368,7 +368,7 @@ Is Tulum safe and friendly for LGBTQIA+ people? Yes, and there are some specific
 <div class="post-cta post-cta-blue">
   <p class="post-cta-eye">Ready to see it for yourself?</p>
   <h2 class="post-cta-h2">Explore Tulum with a queer local</h2>
-  <p class="post-cta-text">Small-group tours led by a queer, nonbinary Mexican local. Cenotes, local food, and the Tulum most visitors miss. <a class="post-cta-rating" href="https://maps.google.com/?cid=11156748373462575554" target="_blank" rel="noopener">★★★★★ 5.0 · 19 Google reviews</a></p>
+  <p class="post-cta-text">Small-group tours created by a queer, nonbinary Mexican. Cenotes, local food, and the Tulum most visitors miss. <a class="post-cta-rating" href="https://maps.google.com/?cid=11156748373462575554" target="_blank" rel="noopener">★★★★★ 5.0 · 19 Google reviews</a></p>
   <blockquote class="post-cta-quote">It was also a gift to be guided in these experiences by another queer person as a queer couple.<cite>Madge Dietrich, Google review</cite></blockquote>
   <div class="post-cta-btn-row">
     <a href="/tours/" class="post-cta-btn">Book a Queer Tulum Tour →</a>
