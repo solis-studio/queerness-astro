@@ -31,7 +31,7 @@ faq:
 
 A highly curated, exclusive retreat for lesbian, sapphic, queer, and trans professionals 30+. Zero planning required on your end — luxury accommodations and elevated experiences, fully done for you.
 
-[Join the waitlist →](/waitlist/?trip=luxury-lesbians-retreat)
+[Join the waitlist](/waitlist/?trip=luxury-lesbians-retreat)
 
 ## FAQ
 

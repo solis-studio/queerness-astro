@@ -41,7 +41,7 @@ import Layout from '../layouts/Layout.astro';
     <div><label class="fl">Anything you want to tell me? (optional)</label><textarea class="fi" name="reason" rows="3" style="resize:vertical;font-family:var(--fb);"></textarea></div>
     <label class="callpick"><input type="checkbox" name="wants-call" value="yes" id="wants-call"> I&rsquo;d like a call first</label>
     <div class="calltimes"><label class="fl">Best days and times for a call</label><input class="fi" type="text" name="call-times"></div>
-    <button type="submit" class="rx-btn">Apply to join&nbsp;&rarr;</button>
+    <button type="submit" class="rx-btn">Apply to join</button>
   </form>
   <p style="margin-top:16px">I&rsquo;ll reply within 24 to 72 hours (73 if I&rsquo;m out exploring).</p>
   </div>
@@ -52,7 +52,7 @@ import Layout from '../layouts/Layout.astro';
   if (new URLSearchParams(location.search).get('call')) {
     document.getElementById('wants-call').checked = true;
     document.querySelector('.rx-top h1').textContent = 'Schedule a call with me';
-    document.querySelector('.rx .form .rx-btn').textContent = 'Request a call \u2192';
+    document.querySelector('.rx .form .rx-btn').textContent = 'Request a call';
   }
 </script>
 </Layout>
